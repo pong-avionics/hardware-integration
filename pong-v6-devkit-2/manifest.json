@@ -1,0 +1,1674 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-12-01T01:37:03.218380+00:00",
+  "complete_default_set": false,
+  "artifacts": [
+    {
+      "path": "mechanical/pong-v6-devkit-2-annotated-front.webp",
+      "bytes": 3780048,
+      "sha256": "40da7420722779604a03500e3d444beb64fd56ea21f449f88d997df65f24583c",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "annotation": {
+          "height": 2944,
+          "layout_inputs_sha256": {
+            "board_tools/led_glow.py": "ca7d0d3bcde6d3b64194fd55ee30c23f0d790f34875a8b23952e4620f20a82fd",
+            "board_tools/leds.py": "409e559b249f8554bb7f0e47108635c3fe7b0324d643ae49dd00353968e1214e",
+            "layout_source": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+            "pong-v6/scripts/assets/pong-radio-logo.svg": "724c9c823f481872e634b63eeb7a9c89cb05f8ce2e904203cbbf65256e83e721",
+            "pong-v6/scripts/internal/annotations/__init__.py": "4455a9e37137750ddc4ae9ce08e513d373fb1edb29611ed1294c580a7a02ca6d",
+            "pong-v6/scripts/internal/annotations/branding.py": "dcaa7b3c4f3447b28e2c531f5063c0f2d688750710fa3f30afd9a12fcf79a0a3",
+            "pong-v6/scripts/internal/annotations/carrier_geometry.py": "02f7a45f46f000c73cbb911e42761a9fa0fe1f2bf86658bd379d14bf3db3f1ae",
+            "pong-v6/scripts/internal/annotations/devkit.py": "5afa72156aa45de1be8948b1ca80ae1640182f45a0026a6d8fb5e45655e21978",
+            "pong-v6/scripts/internal/annotations/lettering.py": "abd2e183cf5224fe71130a26d2f7653852209b168e26245b90a2686962a720a4",
+            "pong-v6/scripts/internal/annotations/module.py": "a585571e19db9f542cd6bb7f9bb40dc514bcf69fb7a51d9d11d7ad6f3f563003",
+            "pong-v6/scripts/internal/annotations/pipeline.py": "ff9e59ee4a145d18c04d9c39e480774d0d075f54370ad51a74c599bc6d22cd50",
+            "pong-v6/scripts/internal/annotations/scene.py": "4b7c906bf59cb8a1f9884e5acd210fba4195fad537cf9c786b6a240b19667d60",
+            "pong-v6/scripts/internal/annotations/style.py": "92edbb717b606df6bfa6fcdc56b8149c6720189a3c8e78c921ae665f7bf1881a",
+            "pong-v6/scripts/internal/annotations/text_highlight.py": "961dbc1fef30f4ac2a6f1feac305c35631124c8c9122fbeea9bc2cb9f45ae8da",
+            "pong-v6/scripts/internal/annotations/text_relief.py": "00e597b619630f188bc8527e584af70426ab588457c748fe7f191a77e6aa2a6b",
+            "pong-v6/scripts/internal/annotations/worker.py": "279fe90ce696bffacb175951f6e234b6874c84eab4f82cedf7d6506f22511f36",
+            "pong-v6/scripts/internal/mechanical/preview_scene.py": "2cb4fb28317a3928e130faa8e79d770b036568a8f99b007d6b7cf8910ca2ecc2",
+            "pong-v6/scripts/internal/rendering/color.py": "42d6dcbbe07c95cbb3f3550323ad33418356408d7ba7b524633279173293a57d"
+          },
+          "led_profile_sha256": "6dc298a3f0a7da1a743d58914b19958000fddac4b6ba8bfc928b8e895b11e888",
+          "renderer": {
+            "background": "white",
+            "component_depth_bias_mm": {
+              "base": 0.001,
+              "direction": "outward Z",
+              "maximum": 0.002,
+              "per_id": 1e-06,
+              "scope": "anonymous component boxes only"
+            },
+            "connector_colors": "public STEP face colors",
+            "device": "CPU",
+            "edge_deflection_mm": 0.01,
+            "engine": "CYCLES",
+            "led_profile_sha256": "6dc298a3f0a7da1a743d58914b19958000fddac4b6ba8bfc928b8e895b11e888",
+            "led_profiles": {
+              "carrier": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D3": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D4": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D5": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D6": {
+                  "color": "blue",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D7": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D8": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                }
+              },
+              "receiver": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D4": {
+                  "color": "yellow",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D5": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D6": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                }
+              }
+            },
+            "name": "Blender Cycles",
+            "projection": "orthographic",
+            "samples": 48,
+            "scene_sha256": "2cb4fb28317a3928e130faa8e79d770b036568a8f99b007d6b7cf8910ca2ecc2",
+            "shadows": "shadow catcher",
+            "tessellation_deflection_mm": 0.005,
+            "version": "5.2.2 LTS"
+          },
+          "step_sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399",
+          "view": "front",
+          "width": 4560
+        },
+        "image_encoding": {
+          "encoding": {
+            "implementation_sha256": "b61fbefebfcfc0f22b391606294c2288c240f4520972158a390079c2a7479fa6",
+            "libwebp": "1.6.0",
+            "metadata_policy": "srgb-or-source-icc;preserve-exif-xmp;rgba8-v1",
+            "pillow": "12.3.0",
+            "policy": {
+              "exact": true,
+              "format": "WEBP",
+              "lossless": true,
+              "method": 4,
+              "quality": 80
+            },
+            "schema_version": 1
+          },
+          "height": 2944,
+          "rgba_sha256": "9b1287305b248c5700ecfa686265802573f15cd1f66c0078d2ca98aabcb7462e",
+          "source_sha256": "395ffa51f9a0bebcdc8b476e7a88eba79cea189911908931cd74575269af45d9",
+          "width": 4560
+        },
+        "preview": false,
+        "recipe_key": "d94d83b2895179baf3f205d3f53f3560620021870fa94ab19f90715b0ef657cd",
+        "target": "all"
+      },
+      "derived_from": {
+        "path": "mechanical/pong-v6-devkit-2-assembly.step",
+        "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399"
+      }
+    },
+    {
+      "path": "mechanical/pong-v6-devkit-2-assembly.step",
+      "bytes": 29205360,
+      "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "target": "all",
+        "preview": false,
+        "detailed_interface_hardware": true,
+        "step_geometry_revision": 2,
+        "step_recipe": {
+          "schema_version": 1,
+          "code": {
+            "pong-v6-devkit-2/scripts/assembly.py": "bbeb9b380565b272b3c369b30072f8d938ba78fa7bf0d8c96741cb9eee79be94",
+            "pong-v6-devkit-2/scripts/mechanical.py": "cd0267d001d7e1d2be27d96faf2b8b28ca4d02684c99242ee7442ee35f91b373",
+            "pong-v6-devkit-2/scripts/step_cache.py": "5a91f13f515839571536a9540e3b58497813f7159f5208c5ec51fb40cfa958e3",
+            "pong-v6/scripts/internal/mechanical/assembly_styles.py": "bd11e2b20773c8c6fc97f80ae4613629ffa2f0ae11ceecf505695249f8740a4f",
+            "pong-v6/scripts/internal/mechanical/step_assembly.py": "bba6fed2121011c793cd47bf69b0c2044594b429529a4491ea067d754d6066d4",
+            "pong-v6/scripts/internal/mechanical/board_geometry.py": "e61f4a782312aad019c0912a9bd7c7a090abb9cac4c0cf78d9e9b381b71f3a49",
+            "pong-v6/scripts/internal/mechanical/export.py": "f070edeb1173280b792295c35df9c8deb1742637793850e9278a0297d62abd95",
+            "pong-v6/scripts/internal/mechanical/geometry.py": "6b3b3c621555f5823662fbb8ce7e823294cd07fb54101d4c438709faebde7854",
+            "pong-v6/scripts/internal/mechanical/interface_geometry.py": "0d84fabce1d36a150717ac5590112c1dcdb3acf9d7a338393d87f6c6c8ca0c4c",
+            "pong-v6/scripts/internal/mechanical/public_parts.py": "5bbb84207ede7b28a5e69b8951bdb3b923933ca128d9a2f506906f9f84ce203d",
+            "pong-v6/scripts/internal/mechanical/silkscreen.py": "92c4bdaa4603a83c30caff04413c25a281684141a2f3f0a7a6b242ba113c97e4",
+            "pong-v6/scripts/internal/mechanical/step_colors.py": "5cec2e5671f58e846145c4be3cd277f5b3b49eb461ced8a3354e246955e1c639",
+            "pong-v6/scripts/internal/mechanical/step_io.py": "93236653ddbcec5549d639765aa102d5ec3e849e80fb9b909fd8a1d0fddeba44",
+            "pong-v6/scripts/internal/mechanical/step_mesh.py": "cf01d14d0086c80c4dee2bd25fd07b31989492a5ed78d9ebedde0f7ba52b1657",
+            "pong-v6/scripts/internal/common/paths.py": "0c7a7452844c8d246350a8e99cbf026e0c9718c8825ad7cb57f755c9ea185690",
+            "pong-v6/scripts/internal/common/board_inputs.py": "0e75138c8218be4475c18f9e40f07486d35a9a72141e4aa0d3550a65922d2d0b",
+            "pong-v6/scripts/internal/common/kicad_sexpr.py": "e13b8609e5f6f4a531d146162cb33a5765f2c1f80c26db8ffa5195e0bc12e30f",
+            "pong-v6/scripts/internal/common/render_utils.py": "b7ffd6042dfe1d7010c0ee303e6742bca695d8185982e69bd1c4d74c407cefc6",
+            "board_tools/board_inputs.py": "e3f016dcd2aa03ba2585837fe354e168664ff63bf639e6e70772ecdba3dbcb0d",
+            "board_tools/hashes.py": "cf12740bb0fe50dca3d04a96e619b4a9326a7e9b38c010948c9b47e55d0bace6",
+            "board_tools/kicad_sexpr.py": "ff4e5419a0637b35b4c5fe43558e0667d99a3955cabfc679e41fb1a2bbcef8a9",
+            "board_tools/leds.py": "409e559b249f8554bb7f0e47108635c3fe7b0324d643ae49dd00353968e1214e",
+            "board_tools/led_glow.py": "ca7d0d3bcde6d3b64194fd55ee30c23f0d790f34875a8b23952e4620f20a82fd",
+            "board_tools/output_paths.py": "48f6b1c071d54988d844c64ce2b76edef0501e14ec402ef3d8912e08ecb7aa04",
+            "pong-v6-devkit-2/scripts/model_preparation.py": "2fc86e6e4132823eab43cf7c16855712f13891af152165ba620d352e2c060258",
+            "pong-v6/scripts/internal/common/model_inputs.py": "732ad05d12d4929e6e09b8f4ba2800ef772bee61dcf877e651ee9db5cbe38964",
+            "pong-v6/scripts/internal/maintenance/connector_geometry.py": "650438bde94c7352f34019058c3a1178393430e6e2e0321cb07fe03aef95e178",
+            "pong-v6/scripts/internal/maintenance/filter_geometry.py": "c14891eb62c7d69144ee5989fecce04796fd39f1c7a6095ddc0b499c67eee373",
+            "pong-v6/scripts/internal/maintenance/generate_filter_models.py": "1b1eac854e2da215a23ee591e2f2bae1ab7a0b11a5d796251af72faebb960bdf",
+            "pong-v6/scripts/internal/maintenance/generate_rf_connector_model.py": "b6399bc0a0229dd1b9cf6c4b84e357256fad7e12c342ef5e7585207d2fa3a3fa",
+            "pong-v6-devkit-2/scripts/vendor_models.py": "7cc36b16e34b9fb760359cb7e9cabfbeedae3801fbeab803153682eb451caf96",
+            "pong-v6-devkit-2/library/hosyond_oled_model/generate.py": "7ec6bb1006146db7f8408edf8cc741f71e2c6e2c70510e2ffcf938ba270a74c6",
+            "pong-v6-devkit-2/library/hosyond_oled_model/logo_pixels.py": "604131fe5bdf6437090d1eaa039893a158b51c7ded133c3d56effdb472c8d6c7",
+            "pong-v6-devkit-2/library/hosyond_oled_model/module_geometry.py": "93f62da5ddb100243e31a8ad35664b32aabc5a786bc4317691661a3dd3f29603",
+            "pong-v6-devkit-2/library/hosyond_oled_model/screen_artwork.py": "23c11cbc71022437f0994843b08aaba1d741f6f68182ce6ac58559db404e1edc",
+            "pong-v6-devkit-2/library/hosyond_oled_model/silkscreen.py": "b1432a86b9f1e69a6485d69d2ef2002a6e4abf2baa1a6cb56df5ea4b82afa739",
+            "pong-v6-devkit-2/library/hosyond_oled_model/parameters.json": "03d1659edab368a1a7f6e8619a4beae4537cac33500a248e4ca4b86bec5f6d8d",
+            "pong-v6-devkit-2/library/hosyond_oled_model/pong-radio-logo.svg": "724c9c823f481872e634b63eeb7a9c89cb05f8ce2e904203cbbf65256e83e721",
+            "pong-v6-devkit-2/library/standoff_model/generate.py": "0a53a97794f794e2255734bffd4d9054479f7e989c815f4a1e6542de93b506a6",
+            "pong-v6-devkit-2/library/standoff_model/parameters.json": "9e8a09a7ad8557dbc64aa80fe822f503df097338c17c2dc8328c6ba7244c234f"
+          },
+          "tools": {
+            "kicad": {
+              "schema_version": 1,
+              "kind": "kicad",
+              "executable_sha256": "0b9d96dbdac9517e7d85833f926fee07a563549ffe2c55670147bff3f562d01f",
+              "runtime_sha256": {
+                "bundle/Contents/Frameworks/libTKBO.7.9.3.dylib": "8297d1959fbfc5c7fe7d73b630b6eec99fd724e587b2cfd220006497075736df",
+                "bundle/Contents/Frameworks/libTKBRep.7.9.3.dylib": "6f2003cb6c718a166deae54dfe986ca057265a7ccd6c32b544a2cb105a50b018",
+                "bundle/Contents/Frameworks/libTKBin.7.9.3.dylib": "5a81777d8f339836f61b7a5affbd9f2093d29bb514395fee3c95f1f958947366",
+                "bundle/Contents/Frameworks/libTKBinL.7.9.3.dylib": "96d587bafe24c5ddad42f0a2b64d3f0ec5a932aa3d33e3f6ebb3f5d1cf9a60aa",
+                "bundle/Contents/Frameworks/libTKBinTObj.7.9.3.dylib": "739b5ae729252d037f07cf51c189bb2202e672a8707732ab3d33c232dfae3e83",
+                "bundle/Contents/Frameworks/libTKBinXCAF.7.9.3.dylib": "5c0db04e1166a08a20f2f62f4827c5225849d4f09bb0df70d5e475e63b63de16",
+                "bundle/Contents/Frameworks/libTKBool.7.9.3.dylib": "140142ca3df15a55eb9b3e3f368f1a7da56c68d147007be5e311f7d0e43c8d63",
+                "bundle/Contents/Frameworks/libTKCAF.7.9.3.dylib": "d42bd27ebc47b3c5bf87599ffa3446dc70030dc3d07daefb823ca7e45fc65b92",
+                "bundle/Contents/Frameworks/libTKCDF.7.9.3.dylib": "626d812da843640f368f8b2648680e520df2bf71804ad8f0a86339ef317582b9",
+                "bundle/Contents/Frameworks/libTKDE.7.9.3.dylib": "f99c3ca983eb0f73b47d607fe0c28a58c9cff98719f82ff31300a089374cd7c2",
+                "bundle/Contents/Frameworks/libTKDEGLTF.7.9.3.dylib": "de61407ba7b7045c085870900f3c3272e90fd6ad926e73635873b72a73f71459",
+                "bundle/Contents/Frameworks/libTKDEIGES.7.9.3.dylib": "f63a5416af22e786815bd97f03e815c4f01bd6fd9bc4b684d1abe87c8610a60c",
+                "bundle/Contents/Frameworks/libTKDEPLY.7.9.3.dylib": "775834f5794fd34eed8525a28978d614bca6b7612f7cd6fcf014f36e3b83db8b",
+                "bundle/Contents/Frameworks/libTKDESTEP.7.9.3.dylib": "5525f5d6db0c2563f78025eddae7ecac38fafb944d99ec9fb3085c36a3afb8d6",
+                "bundle/Contents/Frameworks/libTKDESTL.7.9.3.dylib": "66c322d2b66872bbb4979555d4e8bb849f73b794a1fd663859c6dbcec678f23a",
+                "bundle/Contents/Frameworks/libTKDEVRML.7.9.3.dylib": "7a60eafea5fe9fb5dd40a98edfb68f7ca1134cb937918e12dd0a87eb6871746f",
+                "bundle/Contents/Frameworks/libTKFeat.7.9.3.dylib": "21c9b3ef4a193cda39d290ca2b36b791cd5f0a2fdd5fcb80f5618724587292ea",
+                "bundle/Contents/Frameworks/libTKFillet.7.9.3.dylib": "7424174505280bd2dccf9ba90fad024c992aa991a73af6c472aa90889b6bb411",
+                "bundle/Contents/Frameworks/libTKG2d.7.9.3.dylib": "e946682aa09b212353f2f36ea2b0ee3db2b0de5867e932393b1dbaaf1d53cb90",
+                "bundle/Contents/Frameworks/libTKG3d.7.9.3.dylib": "355ced4137863003b4f84b1361e004450144b4dbac173073c494d9120b598dd1",
+                "bundle/Contents/Frameworks/libTKGeomAlgo.7.9.3.dylib": "c799b6036af921d0e44214d587d718bf4048a49e8cd397ddab540a5a4b88db58",
+                "bundle/Contents/Frameworks/libTKGeomBase.7.9.3.dylib": "99087f02fa20c46acf73b78380d0da1d84a69b6c6b9bff619333f825935e2a8d",
+                "bundle/Contents/Frameworks/libTKHLR.7.9.3.dylib": "2c015a9eda0664285c6124bcd9ebf2bc7669cefa4b9252347adc04336c13941b",
+                "bundle/Contents/Frameworks/libTKLCAF.7.9.3.dylib": "5892692986e44eaa4b0020a8903fb525c853ddc1c2d757b35dabf5d862ce00ab",
+                "bundle/Contents/Frameworks/libTKMath.7.9.3.dylib": "09f6a8985836778da20f9678a92f1e86c380bc64df620d5733ea447b562fff42",
+                "bundle/Contents/Frameworks/libTKMesh.7.9.3.dylib": "bd1be40941d7b4f0583a5de5df2e92e77d85a8f953d7db6fb2e4d9ffcae8a8dc",
+                "bundle/Contents/Frameworks/libTKOffset.7.9.3.dylib": "eda584bc6b6794245587b8fcf47a44d9e972d80a8918c575c77cf89ecb775566",
+                "bundle/Contents/Frameworks/libTKPrim.7.9.3.dylib": "0c79e7e9c5787342afdf5e24ebad066eb870b1ab78a5e89c8df4dfff4f0eb1e6",
+                "bundle/Contents/Frameworks/libTKRWMesh.7.9.3.dylib": "2257ef83f135e9d7da5ca15c32320b0a258995521b802d8cefee8ca75bf2a75c",
+                "bundle/Contents/Frameworks/libTKService.7.9.3.dylib": "2144779e2f7292821ce3d3e7ea4b78f9898b5fe4843ceb2482e191d893d9df9c",
+                "bundle/Contents/Frameworks/libTKShHealing.7.9.3.dylib": "cce0a1204044d7747c045afcc7f4a994e1a24238788d54c14709c7e7f811d31e",
+                "bundle/Contents/Frameworks/libTKTObj.7.9.3.dylib": "d0dd2eb070dda114bf4404de2a1dc1fa5c5ec3b788bf78c13dd71114af3c913c",
+                "bundle/Contents/Frameworks/libTKTopAlgo.7.9.3.dylib": "98cbdd83215bee16351d761bde0d21f770b49c61607e52a103e3ede4ab0f210f",
+                "bundle/Contents/Frameworks/libTKV3d.7.9.3.dylib": "ca025232a22637bbe46465f45cc289c75e36f1ab127d2dd37634ba0847343a9a",
+                "bundle/Contents/Frameworks/libTKVCAF.7.9.3.dylib": "da473970f75b0a7a2ed5a1fe0c3ab8ed52d48a668f18959e13e51225705f555f",
+                "bundle/Contents/Frameworks/libTKXCAF.7.9.3.dylib": "a44fe08176b6f3a9cd0227327ebf26ddbddf1e5eef0fc913d069ccd3f88fbe1b",
+                "bundle/Contents/Frameworks/libTKXMesh.7.9.3.dylib": "41800ec785277b9fa93187a74dfbadd4dbe6b43215929735a1aa1886a9e32fb3",
+                "bundle/Contents/Frameworks/libTKXSBase.7.9.3.dylib": "8c5422abb0e528047115e62eda4b6a8bb585e25695cd66be649d4d231904fa7e",
+                "bundle/Contents/Frameworks/libTKXml.7.9.3.dylib": "8fc5ad2611c5739c591f550ecdcc314d760486bde80abcc90b224e4075b6adbb",
+                "bundle/Contents/Frameworks/libTKXmlL.7.9.3.dylib": "08deecb9c4584a0bb41b81679a7a184da8d11c10df2c8d5a6791a6d60245ca55",
+                "bundle/Contents/Frameworks/libTKXmlTObj.7.9.3.dylib": "69fefe6d29488abbb8d82e7dde58e5e59c645aa77442ffe7e41420b1aea93e8a",
+                "bundle/Contents/Frameworks/libTKXmlXCAF.7.9.3.dylib": "8706ce8ad6d11936f169d7f69a483d24f67fc1e5961eb7f291bee96fad48b02d",
+                "bundle/Contents/Frameworks/libTKernel.7.9.3.dylib": "880c50656a3092535c1e521bed200654d64141bb38c0b2478152ade50970cb1c",
+                "bundle/Contents/Frameworks/libkicad_3dsg.2.0.0.dylib": "c0726fdc2afccc663a3040b32804ec5a740a4c822e4bae787d132ad00d4c0977",
+                "bundle/Contents/Info.plist": "6859d7266997a554a55fe0cfeb80591f491ec0a5e47cff4ef53ac89e45abfaf0"
+              }
+            },
+            "freecad": {
+              "schema_version": 1,
+              "kind": "freecad",
+              "executable_sha256": "781d9d1013694ea843cc57e4784aa53973eefab06feb8c79699690552641f0d1",
+              "runtime_sha256": {
+                "bundle/Contents/Info.plist": "e944790b085ae353582ea29ce4b28862e5df00587509e73315a6563752c040a5",
+                "bundle/Contents/Resources/lib/FreeCAD.so": "5945f6e21ce2518c3796312dd42b7f0b5be6d8ca6e59d9d14fa395eddbfaf51c",
+                "bundle/Contents/Resources/lib/FreeCADGui.so": "5b51e2b9a3f4a0cb38599a3e6bdfbd78849ffb5950976652d6f62df278a9b513",
+                "bundle/Contents/Resources/lib/Import.so": "10cc44a69a9c519a62d59109150fdc6e3edc57dca6d12059f0fe0c0a36d966f9",
+                "bundle/Contents/Resources/lib/ImportGui.so": "7843341052fa025690986eedbd5891d06832676d838f7773c6294c1d81164a36",
+                "bundle/Contents/Resources/lib/Mesh.so": "b0a1e7723c236e4bd507ba28444c199fc5d0d64507cda64b411cd8fc514cd230",
+                "bundle/Contents/Resources/lib/MeshPart.so": "39c0b93c6928d0f96d6b034847c0d3695ad84249ebb3df56f39e15024e36ab9a",
+                "bundle/Contents/Resources/lib/Part.so": "ac6686f481e738eccb46238736e041b56c9c125e46321570e05fd5335696538e",
+                "bundle/Contents/Resources/lib/TechDraw.so": "9070ef7e129f0a35c834c4eeda96fe9b0cb1e3e7577c02421927fa9f5b6c1f23",
+                "bundle/Contents/Resources/lib/libCoin.80.0.3.dylib": "78b437f7fa7337ef76e9167cbfaf9609196f0d2831f1d8772307f33b2ce08e04",
+                "bundle/Contents/Resources/lib/libFreeCADApp.dylib": "cfea3c951102cec5c38b8982ece347cb51768cbbbc1762210e9011e10729bf17",
+                "bundle/Contents/Resources/lib/libFreeCADBase.dylib": "14997a7d5f7924b1f1a6d256bf0ae475376ae4c501a929bc102d4a8edd689542",
+                "bundle/Contents/Resources/lib/libFreeCADGui.dylib": "c69cff8e7f1f866288d626298a5512ebe03ac0fca491d0b242c6a45079b06ef8",
+                "bundle/Contents/Resources/lib/libSoQt.20.6.3.dylib": "299dd3bb3ad59e0898e216b29913f37c1ed5dde20e5a55d089b1a605024c5667",
+                "bundle/Contents/Resources/lib/libTKBO.7.8.1.dylib": "948d97405b2f1963fba54e3108a803be68e295d4d3e368d8e171bf8f87b621a6",
+                "bundle/Contents/Resources/lib/libTKBRep.7.8.1.dylib": "b4f0ca2e4a423339cdf7a5e92700c873f9f4629692806290557a3d49a5bb2f51",
+                "bundle/Contents/Resources/lib/libTKBin.7.8.1.dylib": "9c34eebc81198171d59558a2befceaa5281be0a3f7c1fc51b71c6369b955aea4",
+                "bundle/Contents/Resources/lib/libTKBinL.7.8.1.dylib": "da7d6f36139f4f40eaf44661c25854f0bd605bcf6b83455fdab7413e9d5cbfe9",
+                "bundle/Contents/Resources/lib/libTKBinTObj.7.8.1.dylib": "f9eade6c4654ad51cbcf5b6aa1993eded402db2a503886d145529550bdbe5c9a",
+                "bundle/Contents/Resources/lib/libTKBinXCAF.7.8.1.dylib": "d80bc4c2903a5547d9ca47a42dd2652c0db644f9072c0e7b7622ff73387e70a5",
+                "bundle/Contents/Resources/lib/libTKBool.7.8.1.dylib": "9d466405c54758ddd93ae617817685cb60b7bbb3b7f3032a8bd4588540662519",
+                "bundle/Contents/Resources/lib/libTKCAF.7.8.1.dylib": "89c79e6db0aea34b5cda2cf4376dc0de25c612ff83c858c6c7b1142dde18afdb",
+                "bundle/Contents/Resources/lib/libTKCDF.7.8.1.dylib": "675f0ce382d71bbfbe6583ebe40fe1d69815029673f23999e782df13bc8aec2d",
+                "bundle/Contents/Resources/lib/libTKDE.7.8.1.dylib": "ff56744be61452e03372229f8400fb7a9321428f109aaadcd3d202f1beed6889",
+                "bundle/Contents/Resources/lib/libTKDECascade.7.8.1.dylib": "b1d2db2c0ef8a5579e2aec50a00b0baad9fea25173471c4f27d4a15571e84f1c",
+                "bundle/Contents/Resources/lib/libTKDEGLTF.7.8.1.dylib": "9f7f8e56e1468e2ed860b1db24986b092d5045516b4b93a9b1c7b1c5dc115003",
+                "bundle/Contents/Resources/lib/libTKDEIGES.7.8.1.dylib": "bb1522b78648ae19dc3ac613101bbcf2a3c5b2cc6714675e72b1b2e28be79622",
+                "bundle/Contents/Resources/lib/libTKDEOBJ.7.8.1.dylib": "f6e60b5f6b057216e19d6ce256d71edfdcd3d432273dc314a928e05a4863aa88",
+                "bundle/Contents/Resources/lib/libTKDEPLY.7.8.1.dylib": "86422bd88079d5d074f6d1f3f2c39cd32e2761d2d84f6d960d1a6ea663ad2422",
+                "bundle/Contents/Resources/lib/libTKDESTEP.7.8.1.dylib": "ed68ebd1c45bdca3e5ef5bd015297074989411f51abbbac13932fda8bb472ba4",
+                "bundle/Contents/Resources/lib/libTKDESTL.7.8.1.dylib": "dd6e29df1cb445d04f236257d257eca87b95e75334d0d95691f7a387af460a33",
+                "bundle/Contents/Resources/lib/libTKDEVRML.7.8.1.dylib": "02fcf59a33ca133bd31b1c56c747eb8e74dff739d16fd4ce84ff42fd91d7ff57",
+                "bundle/Contents/Resources/lib/libTKExpress.7.8.1.dylib": "bd5814e7ec12568904e2768dea62b42efa5ba54bab63bcd8782894b8969b8861",
+                "bundle/Contents/Resources/lib/libTKFeat.7.8.1.dylib": "f1c5be9aa62b6d31c73376aa9aa339285b0e03ec8906112a178ad84895da0543",
+                "bundle/Contents/Resources/lib/libTKFillet.7.8.1.dylib": "7fe86bda3c8018e7ef2e49f085d1f89058938e8c9f8fd87a43565cf7d943f571",
+                "bundle/Contents/Resources/lib/libTKG2d.7.8.1.dylib": "c7bd9dfa7d3e64886974aa4d643a9e4b8ec6d6bcbbd920a7204f6b794b6a8298",
+                "bundle/Contents/Resources/lib/libTKG3d.7.8.1.dylib": "ed962054ff4a8fed4ba0add689613f1e2915bb5b4caca93496ac94f9ea1c03e7",
+                "bundle/Contents/Resources/lib/libTKGeomAlgo.7.8.1.dylib": "6d6d2bcd30a9a584b29ffa1a1c9fab22bf9ab5f1b2975227cdc864a9fb3fce07",
+                "bundle/Contents/Resources/lib/libTKGeomBase.7.8.1.dylib": "e1e61d50664d9dfaf22eea8c6460cc5abf569c2ce97f40e4b3c1e5faad011611",
+                "bundle/Contents/Resources/lib/libTKHLR.7.8.1.dylib": "9b5b7365c5e7ebd5a8f91a1bb50b7dc694adb252b11445151f6c09257e797bd6",
+                "bundle/Contents/Resources/lib/libTKIVtk.7.8.1.dylib": "d793614255937244df7d426f8ddaeaee08cad89a5367ba08c351df2d67485f8a",
+                "bundle/Contents/Resources/lib/libTKLCAF.7.8.1.dylib": "6aa1590ee7788b31b01a0ea07e0bd57d4366bb20c13efabe7ed9f487c709dff2",
+                "bundle/Contents/Resources/lib/libTKMath.7.8.1.dylib": "d89625000b762398a71e75eb4023ecfcb7095afb201b83cd89c02e83103e9026",
+                "bundle/Contents/Resources/lib/libTKMesh.7.8.1.dylib": "ececc404a57b3094e793604936516b74c8cf165d8cd43445a98d6c67f6469ab0",
+                "bundle/Contents/Resources/lib/libTKMeshVS.7.8.1.dylib": "078f23c537d230198f8c922169fcb70e257b5fbd2836a5ee1cf7fb7c23611010",
+                "bundle/Contents/Resources/lib/libTKOffset.7.8.1.dylib": "c3b1f8c39bf6e2607ffca509ad0c746927cb881afb05eb34f62f4d8651bfa1e0",
+                "bundle/Contents/Resources/lib/libTKOpenGl.7.8.1.dylib": "aca8326cd461670f2e56f6fcdbefab970b454ae63195cb7cce3a17218fd729e3",
+                "bundle/Contents/Resources/lib/libTKPrim.7.8.1.dylib": "34f4d18f5e492e2c94bd4ea5c54932e2322c0605370c18446d90b80ad2dfa85e",
+                "bundle/Contents/Resources/lib/libTKRWMesh.7.8.1.dylib": "d9ee13cb984d48d5e0233bfe99cd0366225d3f97bf37757bf3d1bea09fd7daed",
+                "bundle/Contents/Resources/lib/libTKService.7.8.1.dylib": "aa96e34ac3c01101ac3b1e56eb5e6199b965e4d8ba24b3781664da775651e85f",
+                "bundle/Contents/Resources/lib/libTKShHealing.7.8.1.dylib": "3c6e14946490822a8fbce3b18a02c2564f02019b227336b23344e55720a4e83d",
+                "bundle/Contents/Resources/lib/libTKStd.7.8.1.dylib": "13866be0538cb2d619baf2c05cdb17892cb0feb4b1d5560288bb06aed929bd72",
+                "bundle/Contents/Resources/lib/libTKStdL.7.8.1.dylib": "fb2f2df1400667caf36a353598fbdd7dca6e53062b7278a66a5cd2c77ed4b9f4",
+                "bundle/Contents/Resources/lib/libTKTObj.7.8.1.dylib": "e6d94bd3e37d7b44dbc23a4ee9936e3aaa42fc9220cc2361f95227f1dd5df011",
+                "bundle/Contents/Resources/lib/libTKTopAlgo.7.8.1.dylib": "56219de62222e08d1236bc03489eec86ca23fa08991cafeb14f32e38daa23dc7",
+                "bundle/Contents/Resources/lib/libTKV3d.7.8.1.dylib": "607390bc60a9c5678e9526de49ec7ae3c01488e6ed1c8d57e119ffb2c004dae6",
+                "bundle/Contents/Resources/lib/libTKVCAF.7.8.1.dylib": "da0ac2a7a60e345bc89879eb3767e0519032e959b9e16a19d37b639f3cbdb5ea",
+                "bundle/Contents/Resources/lib/libTKXCAF.7.8.1.dylib": "14120a16e644e8dd173158291b14dafa5cf5382a3a7ad3284c12dbb01684796f",
+                "bundle/Contents/Resources/lib/libTKXMesh.7.8.1.dylib": "4c18ef0138f8fed89f3471bbe47436139e725934c68c4ea57f2fe27f4f5ded1b",
+                "bundle/Contents/Resources/lib/libTKXSBase.7.8.1.dylib": "c7fcb9bdee0d0a12d0322f70f731b16693257f0b6d58d8d671c8a18951914400",
+                "bundle/Contents/Resources/lib/libTKXml.7.8.1.dylib": "f650cae7ffb7c2ec6755fe44dab58008e7db2d5e00b1837d75b602f3475de0b1",
+                "bundle/Contents/Resources/lib/libTKXmlL.7.8.1.dylib": "880a3dca0ea5b18ebf6fd93cfbc009c5448c535721f3e4c894e3e585546179c1",
+                "bundle/Contents/Resources/lib/libTKXmlTObj.7.8.1.dylib": "3432ee4b2d4cc68f895119eac7006f837f3f3ea15f9215debd7174884b4409dd",
+                "bundle/Contents/Resources/lib/libTKXmlXCAF.7.8.1.dylib": "59dd263dc86f5b927335bf99caa4d2710e9e76a1867dc6c4f14d05ac432c70a1",
+                "bundle/Contents/Resources/lib/libTKernel.7.8.1.dylib": "220f7289e6c633ff01d13f67a0da72f47450f3485eed9c51130a75166f86d040",
+                "bundle/Contents/Resources/lib/libpython3.11.dylib": "c7137d8d7d5d2d487f4747f2e946c7174a3bbd23c5ffa35e60b77442005e2d7b",
+                "bundle/Contents/Resources/lib/libtk8.6.dylib": "1cf50bad93ef67769a2f77d86d66eba3cfba32470efe300baa6071a24dc24cbc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AIS.py": "5dcfc759dcf9ac5e0f438f3d54789fff3e7095dcf1cad91cf3515b09fca7b0aa",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/APIHeaderSection.py": "180c448ee7c9a18f9efc1b661a44d36a4744962d7adea16fecc80ce1418e3b70",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Adaptor2d.py": "2604a1839215614904111b5b1e06402a395cb8daddeeeaf189f639f6462923fd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Adaptor3d.py": "9237af2454ee78987f87c67c957caec0619a8df8f10e0543345b8c63b5880e1a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Addons.py": "039cd8b4d9f38588ba0012c81cbfdbaaaf416eff4079465b405aef1071c9618c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AdvApp2Var.py": "d5bda0bee4c90cd28b8d623a9711c9726643bcef712b0568277a779810d2258b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AdvApprox.py": "55e4cbe92b905651104b57805a825a3b37cbc4ebc3435c775f460bf8af332a91",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AppBlend.py": "cc901f3789bc2520f4af58c817b271c084618ebde9a651d6450dd32ebc93ec7e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AppCont.py": "71f7bb88b59b662860bfd7036af5d4698df9f0366e151bfd0b79735631e3ba4c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AppDef.py": "7e2ff58936a8d336e43e76f378d97c5774649dc6d9de6ad5322759e7709e9e2f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AppParCurves.py": "8e239ffb66a7d7c94fbdc9acda20e64ca6c7851ae8b065bd3c2f483fbe7b09f7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AppStd.py": "20610316b719f8bed35e91fef7e13196f2684136e7ef562f1880c0207de7627c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/AppStdL.py": "48df55f46c8b00dabcd93ff282b9191c722a44bd037435379cb4942e87fa4f3e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Approx.py": "89656868ea3f2d19c7e90d0f7c21bbec300327c72e052a0ca3ec9bb17c743c5e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ApproxInt.py": "c57e76692e8b0112ca12a371a9620df9705b661df413d1acb6e9a2ad089eed48",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Aspect.py": "439e1b521083473f61e7587759a66b5cf6f060b068ab04607181185b6a64ff31",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BOPAlgo.py": "59322d61de6f0030abcd9d8328ae776d26912ba784b2cb3e0f479359aaac453c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BOPDS.py": "5133ea9aaf5fbd30318dea575c559bd365e2ac44e8321dc12e44051a5d72ba89",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BOPTools.py": "c9642034277b694c9f45cdcb883d18611a31c2db27f35ed82347e2540c8b4011",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRep.py": "fb7e0071e11d2bbff1bd9ee99797a3d9e1516b8149f4db114492bc20b3f113d6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepAdaptor.py": "fda324f17f115ebbcd77c52f849db9372a2fe3a3fe6322e479d50c5b00bf229d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepAlgo.py": "6e2d115d88423cfbcbfafa5f19fa5d30797d016b67463797b821e7f3ac8ba9fa",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepAlgoAPI.py": "b533beb3388986fd930b1768b79dc1e7fce59e6124cfc173adc6189d122cc951",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepApprox.py": "464c1cf3036db5f1054493f5fad37fb553e4cb6800dc165d695a3e5b7b7ae484",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepBlend.py": "195c65c68ef376174312f13d16f3e375686b0c01379b96fbbd41d100ab1f7f48",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepBndLib.py": "33b15f93016987ddeb2b5b19542efc193716cc7cd6558654df3d535cb17b521e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepBuilderAPI.py": "20337a2ee169891d5f15baf90ca14debebf7463014fbfce80c27277c9a3b3fe1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepCheck.py": "b968264817ea7d23a74026ad9e748a5ae3660ad7b6af13bcd1f4b893695eab27",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepClass.py": "c3f5d783a289fc89ed1502e01014fe53905b7f06c24ef0cd603b0d4b3e76c5aa",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepClass3d.py": "c26b69477385a6e24d5a9a00fe990c1925e1642ed8a0bd8397267f26d8eeb4ff",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepExtrema.py": "71ce984b88b99c024c4f770790cdcace4b49d2159bc05bfaf52ddf3e06beaa37",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepFeat.py": "41247e00ac8c91560b3b55595c230b2c1e865dd08d0c92f9017da9f7f047a805",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepFill.py": "64df7695f34cfc2f967d9d4ea41259f007b08dc3555467b18884d1d8abb87b28",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepFilletAPI.py": "8215534224497155492a5313436be42cac40e57510d95ea93e4e778047e43b1c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepGProp.py": "90a4031dc5f340a34d7f9c8e01ce63b77e30b6c82609c5b7b27f90a7886e4bd0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepIntCurveSurface.py": "6a4269c172af7d960ac92076c50d784363768cf8a5c2f33e540732b9c7490200",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepLProp.py": "8fb46abe8fc8a3b220d4dd967ac5bb747110eff61bd189c002f2d3937feca700",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepLib.py": "71ba6ba7a5ba567b77c06992de501bd30ae433f83f0d2b6d0022d2f8f333dd86",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepMAT2d.py": "a01f9d332588b012264bd6117305b42fe6251243c17ace9b54afda0df936040c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepMesh.py": "f1db364aeaa61bf7099e67c532ac7263af5e565f32cb2c5e2771067ba8f4a823",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepMeshData.py": "27e671d7bbab752f7aa432eea6e1dd873c519359f2b91a716b77f6f1652a7895",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepOffset.py": "42468305d1b9b7162a1ea06c507e0d223b2f5b815c3b71a6cf028af9984832eb",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepOffsetAPI.py": "a6e8a2d5929e37e7b3facaff0916b394ac4be15eacc416b4eccad33b8a223729",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepPrim.py": "349fb8a65fd072ef9bb48585582231c8bafead909f638421034a66cda11a0abc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepPrimAPI.py": "aea507c309a93dc6e21666be012c77ba9bd9fcc863dedcb67bf10f8df5409b4b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepProj.py": "4c44b425f9b917e470818a6790bf6e24f2c17f0dd696f4021469f8905a999b81",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepSweep.py": "59e5a53f5fdc1f553409c68188a3f4f5ea0ffe701d609fd91975d3d1fc5c6f50",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepTools.py": "bff27eea279bf17b7eb8c375fac3a28e960c09e4ba0e3c9b81c0bc6a207eb163",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BRepTopAdaptor.py": "7c8205bfb4d47a33d5ac64c587edd8414a56e4f0b28c72f01e39fbc7b444b946",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BSplCLib.py": "a040129ffc5f10fcfe4a33538b65e5dd1c0735d980b3503507b61bc50209e608",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BSplSLib.py": "a9a0c0a2b899f011e202cca1ce90f4894a868ac1c74bf2339a62eeaf93a0d505",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BVH.py": "454d584e6e7de7e3b165ae0e393baf9ddfbb4e4bfcd2bdbe5d1eb1af2d62a748",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BiTgte.py": "0c05e4c7face923789dc0d11d2142b8082f2eaa7ddd9e50b808908a203014561",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinDrivers.py": "1af0596e7c6e828d9ed2e20279713522d1bdf3f9f2ecc860adb19d6883ebfb95",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinLDrivers.py": "db3dff811f966d7079a46f1865743c0b1a82cf055bd1b20fe9617ea4932459c5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMDF.py": "1dacd0664d0aae57df5d98d44b458c3388882e2d19d8b86c660d56c07bdfe9e8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMDataStd.py": "13ff14e445762c73645eee1351a9f559e5d6b1fcef8a6d0d8aa2e9c6c5bff6e5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMDataXtd.py": "118f826b99eb3fe5211aa28d0f65013b02883e8946fbd89dc6ceb44ea360fe67",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMDocStd.py": "019076bf05734c1cabb4389c18c01c5bbbe346f791d02a428553ec9e1776980c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMFunction.py": "5ec06f48ebed0f4d698486ef0e654ff3a486f6423d4cbb710c392f06c2edc988",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMNaming.py": "88843b88a9920c591430a696832a63b281741428eee6ad1a3aa7ab1ad3e5e7a7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinMXCAFDoc.py": "94706d7a7c457eb470fffbae53b1abe3ef2753fbc05915020accc6c1df081171",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinObjMgt.py": "fb61522fc93df4af8423056d43fe6f645cdb735005e3293de51b9c618ca12875",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinTObjDrivers.py": "e70d8f9429e2b74429bce204563a08b24a358d132dc90f372467c1bf6bd2480c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinTools.py": "99bbec924f0b7ae9fc3f5841a29cf9900ff63eb52632bac121e1c676140daa96",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BinXCAFDrivers.py": "18eb5b9579c174e5e60271a547026610e607813870c4f967e2546699eddd231d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Bisector.py": "abce5e81b21e95c698f4d2502f39ba9ee0465f7b86dd043b68f57ef55541c9d2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Blend.py": "97ada10e7ec1bf04a8657c89079139e15d79b4b338430d6d446101b343b12796",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BlendFunc.py": "3ebfcd1223c2622b8a977647283085014c73a48ba07f33dfa4076f843a99801d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Bnd.py": "d52376ea412f67999337fb6e1946ae7cfca6a36589fdeb67c4bdbb8b4e7031ed",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/BndLib.py": "7b3be2818707b47f18665ffc6d6cc4f05489a11dc55580b759269e57d2654a32",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/CDF.py": "a783673e17c5fc8581ec64c274dc1613281165e15349cfbaaf02dfcd6ed8e079",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/CDM.py": "e73ac8157c3ccb92ba8e273608e57395a41699106756695ae6a4c23e6ef37d72",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/CPnts.py": "919e2daf03f37f7edc57e0fae16499f7341103db8768f8a912f2ae3ad740dc6a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/CSLib.py": "77608f7e1a05c55cf9818ec3550d01505ed82b66b5ed8fbfe04de90c1b0f6a65",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ChFi2d.py": "2de82149f4401ab89165655d8be09bac934e7b6e2f5a014718f33d37e1f7cd98",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ChFi3d.py": "06f7591960fd9144f9d65d2160e147a91fd54fcb8c5c9a715a739e7bccc270e9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ChFiDS.py": "85cd70207c3ed51a187f3ccfe974f39d881c5e33b10a31af7bf130df3f3c61c2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ChFiKPart.py": "d96271f046b84165ba8aa920a86c6de006c98bed5876f23506c0b903ef38c829",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Contap.py": "ec7255b836fa9affd464421817165fd104a9dd132f837bdded658eb0ff575001",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Convert.py": "cc5dfd14cc64a8c617bcc8198ba80e06b18f40d4be422b66efda1b61f04106a4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/DE.py": "189f20dfd8f44c07e360870948d2fc011b9633d704bcf8b00701a1474b77efcf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/DEBRepCascade.py": "a10c98d65ba043daefee459a4abe0895145e75aea9cf508cce24feb58775fc99",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/DEXCAFCascade.py": "5cd9b809c501143ef2f6c3a22ee06e08861253306e69dc5e7f90bb00c71f7fda",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Draft.py": "b039181c5ded938ef3ae0a225aa2795d6132b659c75604b3c267f00ca580f8ca",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/DsgPrs.py": "531f9a36c0ae60083a5702e2c8400bab07d830afd7ac51823a85d0bac394827d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ElCLib.py": "4f4a405c6afcdd5b5f0eee197988e5a21b6fdd809ea29b6c176424c0f3fdc2d6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ElSLib.py": "aa747e7170f5f87adb243f71f275f2b92c8469a0e020d6f5b9c1d8029e6c377c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Exception.py": "753572dc7c5ed0ba4e62edb68827f3e726f47d7ca76dad808bbd502fee14d13b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Expr.py": "b4c3313811c45dd56c2f803d534a182a5c546c658c8432552757f799fdf3ec64",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ExprIntrp.py": "52d19d0d332dffd2745ae3d728c4ee02867e8dbf83b743b2f6aa94173a06a460",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Extrema.py": "63067d0b1476ba404fd7b4bee73f960ad6003db98f6b13e954120bf3581eb50f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/FEmTool.py": "f940df5ab88ecdc35cf43c328534fcf80cacbc1a63d56200c797a2c2b2d6c017",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/FSD.py": "3725a36250d4b24dbac4f72e0d3259174a7ac54be97ddf9e2e9f58c7e4215e5e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/FairCurve.py": "f2bfe3bf2d59418cdc244caf931d00ff7ddb9db0003d4285f0a79be25d49fce6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/FilletSurf.py": "71d8820807e70b27b5fa1548420afd70a09b37af53d1bdc9d10d8ad615943022",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GC.py": "6ccccf05477991747d5a327a9671863221f74dae9ca75890013317d628e1ab73",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GCE2d.py": "42380268904a34b5dc557c9f2245c95a533eb5237a2d0f43fbb6e9a102bd92a9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GCPnts.py": "fd5921184ae3420bca2ef2b6286442a03332be2da6c9141397f4e54e926ccf34",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GProp.py": "3147c29100839c9d5ad087d9b55091c5f611f420ef60cfe9628e12c8c5fdf320",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GccAna.py": "c8a25bc7e82e9dafac3e78fd2a239559f356559e4454ec672a160666441c6f91",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GccEnt.py": "c6df46cca2b23d40a8c250d81dc9885781a2c706518a73f28e7a578462414df2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GccInt.py": "c6f12327e6fd27d349f91f829e9a4100a657185e5ac4971c746610382be2e17e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom.py": "28aff210e02c4368365bdb19866d8fdd3cfd7bb6a5f3f174928d0b2dcb7fa831",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2d.py": "3953f40e14e527b3fbffebc8fc2cf47c79d4ec81fe26979c4e5c3324fbe9dfcc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dAPI.py": "db3c648086b6eadfe606200ba9b76ce074dd7ab2a0dda78e3b75eeebe5b4e31c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dAdaptor.py": "2172769c285e1df4584caad403dc14c6217c135690d9f92d4ea64393262ce07d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dConvert.py": "7006f2bd39a070bf6278f98c3951ab8e3b94b3abe3dc4acfc247d3ab7364adee",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dEvaluator.py": "c1d452e08c3cf7b7c6d0aaf91cbfe1a497320a8db48268142ddfe176754eaf9b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dGcc.py": "eeda7439b24c5f8d4e2642213dce5ddaed1a6005c66fa0c3d2a5198cd8f64a16",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dHatch.py": "c83430da88731e47536fa100ae41b884df587fbe4a85ebff68d08b04dc8a2691",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dInt.py": "f2292a05be51f630169f86fb7e5a36d0daffa0c4dce8ecd0660618b09a347554",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Geom2dLProp.py": "e0633419b9059a515b8085efe5445004f3220eba97745c9378805423174eff90",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomAPI.py": "462aacbed2ea492a361b7b17e0f1aa699ee58f8e45900547d2786b89be0d1ebb",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomAbs.py": "75652dfacfc5ec000175e5f45a284b2ca63007f1b07e926257b3072d1024cf1e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomAdaptor.py": "3535d844dceb500bd7c3637d97b02c94bf77dc985e9e6bd13785532a26b93401",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomConvert.py": "ff979590c8fe9027fbb4aef32adfe8238fc580060b8ddace12968317131fd62c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomEvaluator.py": "5fc1ed2b377d7bc9d2acb9e962fb0af7872a1c251026963e93faaa4d12862aea",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomFill.py": "eac93aa789c8081c260a1aaf65854d824543759b4683e2ee48879457640a61a3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomInt.py": "fcf77b88f5eb79feb8e7df09eebc96590d6c92034209e45e86799f6636d6cb06",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomLProp.py": "0825ede9afd65290ec9e1ae7b78cbd433aefdd5c19a991e4c99c7917a759b03a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomLib.py": "53c6cf54f33558c030e2a4f03c749c538ac67edf2c10c727f02288d65a8ef8c7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomPlate.py": "a593f1e4f1843a341474a2d0928d62ce656de067a595b9027d99528920265ba6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomProjLib.py": "d17abc5f4e33e777fb87337078860e2c1384daa07cddac3e1663945f3d4a4c98",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomToStep.py": "85d45709de0cc002f3796f9376e72fd4b5f2951071a83e28022fa2b38635a4d0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/GeomTools.py": "e099015f9dbdeeeb53bdebbf379e517562a199ba506f4bf2346cdc2b2f5b8030",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Graphic3d.py": "5acc14b7de3758b6128ba2bab2d7135886a18f8419e166c0e7f0daeb7fbf02ec",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/HLRAlgo.py": "cb5f51473d2876535bd034b7d288fd57a7e9777b5e8dc98d39fb0af20adaafba",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/HLRAppli.py": "330694f65bf366fe18ed5e73ed686ca6e9d0912b30da34c6ca8a7268141a9239",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/HLRBRep.py": "c3fe82cb259acd2d445100789207bcc8fa6f2a200bb2d0482c4c9ce7fb7f742a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/HLRTopoBRep.py": "9b1f5031caa1a8d6a061087ceca7bf81320784f5116192232bfdc521e5bfe39f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Hatch.py": "36c01b553ecc5980ac3ebd94d0e191fb182ddf8f8ddd39376684ac8138d2eb08",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/HatchGen.py": "6d973029f0afbfa7199de8a856b591d6daf37aeb00a170b2defa7db3c8a5ee86",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/HeaderSection.py": "c018d6d0c7cba79fe7c76a5784c903268477a7c3cb00fc0c218d5f289c1b10d8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Hermit.py": "9eaf1cba19c924abf1943ad3f2573e84b31edc0ef4066d9fb5fbebc8faf646db",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IFSelect.py": "841d1c898544722a0d7179e141960611e0015e85e961dbcdc4e024ba36e21f62",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IGESCAFControl.py": "ec6c7a4416495263d08fa422ec480b3f4325de422045fd8c698ecccafe996672",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IGESControl.py": "1fd878fbbfb55316117ebe20ad9b9c2b878cfc20c2a08f6daff40de56fde52a6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IGESData.py": "d8d9bb66c0c871e06497ce000226cef2e3b2086ba20c14479938740e42c0dd22",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IGESToBRep.py": "ddf3b29d8c4dc29d44375f33a768936087fad0116e49480a8c5d1550267d2519",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IMeshData.py": "1fab400f42baa846095e52b41205cbffcd2552ff9368b794e869131fa8fa221a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IMeshTools.py": "73743d9dfe105dd255ef1accfd2eea8e842c6a90a36e65dc629fb3648a7f72f9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Image.py": "f37d40aeb1a1a66a8d04068095587bd9a0d38d81fc393f2af45b6c0a1d25a3d3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntAna.py": "534858ada5dd5964b3e9885c588d6779f9b98ec3e513cb8ec1a6de146cdac870",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntAna2d.py": "c502c6bb32b4a6fa98de2f6e2de76acbf30472323cda62ecf191af4c586a1750",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntCurve.py": "78be4df99e3007c56d5f429812a565df558ea8c5c5d50dd3ffba0c2abd423d11",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntCurveSurface.py": "989f4052a99fb3097dd41b7ba08bbd1407df1278edc183e18fcae3805ad76746",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntCurvesFace.py": "eaa7973dd3cc6a60eb225efc139d40640e2ef4ce6dc96c22d2124da7cc87d2ee",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntImp.py": "e88bb6af2fa4f51c650533f585375721a051f402ac6f775a13650680c04b97d0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntImpParGen.py": "edbc788b22fd000e445761125ba14221194c148c72207f01d1c4a24f45e983f5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntPatch.py": "899df0210ab6255fe519aba13709655ce44c0ffc9552e27d14b5ddf2f924587b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntPolyh.py": "56029bf11da97cef57153f77646d6eb1a70ccdb7966a27e6dde6c1c03e03399f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntRes2d.py": "3a2ee85501039dd63c633e85db0f92f69948cdf059dfb93bda78090571097cc7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntStart.py": "0089b9c3546c5d5d1f165fd79f6b18ef7b83d9236cf97d0417de7ca85db5ed88",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntSurf.py": "b7ad6e984703df66f6527b1a543bec0eef7411f3d4ae597356d659800ded40a0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntTools.py": "e3f9b4e08be80be1c83ff3026b41625b1246c27f083ccc01ce2b87314e3bf8b6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/IntWalk.py": "f20521e7d8411e8bad549413dc657004ad03aa7cd549ed5b339e71fa09c1e9e9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Interface.py": "50669bdf40d973ea17e723f2e30450879bdb9db50191175ccfd22d790752bdac",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/InterfaceGraphic.py": "c60b14fe3d87b541129b69e0a063a70b52a556033b3451d9402a62950539fc49",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Intf.py": "0b7a4128a6ffa6146a4df0597e72a07dded188933edfd6819b41564d2be85614",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Intrv.py": "ad9ab61288ff2b9bad987de6bf5d68aa4ac3ee9c04c92fe5ec71ba33e86ec85d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/LDOM.py": "d95113932d5387d8b8ca434b1b14a894afdfc0aafa7446c1f083f049cfef7ad9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/LProp.py": "67a95c0e2e7b206baf3a2a73ba2e7a680272b9b075c920a3d2b54a052fe6bfcf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/LProp3d.py": "9958846d8fd4860abc4ccae20dbbac1ce1aedd72134c7a5e709739f23aac9a63",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Law.py": "79004de845bf4b2ac401edaab24c8f7c064be34d02d3fc812eaea11308635476",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/LocOpe.py": "fdce1e0600cbafbc63f25685f34164efb33ed5a754c92c943adef4f10eec537b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/LocalAnalysis.py": "2f9db915fdb0df00044c0b346a81f6fe8916f7e5b7f9fc68581f8bfd063c0741",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/MAT.py": "dc5954b0a34a3ed1e7408b7a13ffbdb3565f3f5e855ad6dbb3d26466a8e9cde6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/MAT2d.py": "ec9dba196cf75b4345a2650881220b98e8eb7aea7531f6a772f9646dbdd812cf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Media.py": "0b53fd5ac02575f2f57057ad9f400cec8ed689a6c2271793d58a244e81484c9b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/MeshDS.py": "42741978e76e8ed6f030ddaf5c876452b25069d44f870a369848abd774c9229e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/MeshVS.py": "6ff722d8fc41d36a4162cdb86eba3882b90463aacee23c322e6cba32bf20edab",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Message.py": "d5efb796a2bd4d596f7977079623e0b91ebfc936ae9d6085bccd314a377145a1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/MoniTool.py": "24169a3d92ac4d5001a6e1b0a31875d4d69460295a811edf966f84644678722c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/NCollection.py": "7f770111a803cf7b19ddd81cfebb5091c4c22f2ad4d9897603e641da26c8c0ae",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/NLPlate.py": "f7187056a3b0cb89c995e96a44924423b105bf4ffa91f0e082e5550905287697",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/OSD.py": "c51869039e4302bccb766d8cf02275d0a7fb7c71201ff9a3494212abab824854",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/PCDM.py": "bcb3acdea5ace7aea55d8bdeab25c999b4452241b305f902c3a2543c2332f426",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/PLib.py": "9a98fc33b49ed69c410a243a9d49489d2609d0d62beeee467c84fb7b591ea98a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Plate.py": "b4ad0110fc71bb79e05ce54f4c8a34b34093ec80664679968711c6cf5e7348cd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Plugin.py": "f6b1be905941c3dffe04a68369de797d83c882d8124fd13de212046d27a4ea75",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Poly.py": "2c8324926575ae9e757db8cfe2b7d2d975186295a010753c6c49e13ba9cd9c40",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Precision.py": "651fbe0e6f628a4c6d821e19cd0a8d7a3ef276d2c52aeb0251d4dd4b061f62a6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ProjLib.py": "92570b48b737b87763527d96f6fde425bcb408f67d299b5a18a512bab1913d9e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Prs3d.py": "adcc92347af52d53972df4f4832bf9188c4f92c69140b881aaec068d92605234",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/PrsDim.py": "1a5107336ab77038ed7933da27a43a67dbfe0632f20bbcbf3da656dcf3511ed4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/PrsMgr.py": "24ab66bd833f1cefea54955945d859d61044556b704e6ebe79c65192702fe712",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Quantity.py": "27c951146a3d2941edd2fbf87359feb390b895e9c9ba06ebe50b470ee6ec3dbf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWGltf.py": "c66d8e76812ee255318ca30cc626d8b7805f39860c6ccc117825aa872cbd4eec",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWHeaderSection.py": "70ad11d0e60901acf48e24aa6793e37eaa71155116225e767ca5a56ef53f9275",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWMesh.py": "584ad940ff49beecb7adb1c794ab8e9f121a6393ef97198af69d5aa638f13451",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWObj.py": "27a12888de2142cc40b533658f3828d562130e0abfb6133dad86136fdc699842",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWPly.py": "887b96b4ca01a2fc84ce1aa3f090cde8b6a9f3b7a516ba2c9ba91f5d044b4e78",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepAP203.py": "31330c8d56c021348488a2da56e148b70de872a49f765e76e9c2866ce0aedf11",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepAP214.py": "636703fd9870b3a7d49ef29af032c64f3a02893f55c55900bbc228571d843307",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepAP242.py": "a642e92af798fd394564d8f2dda100cd8ad146c1d8929ea661658522423fb1ed",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepBasic.py": "e62cd12c90b18734a8e7b24ab2da4df1702954a96fdab70b6e480323e6c3471b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepDimTol.py": "db3dcfc8f2605bc1c4daecb763d692f660a708067806f99f3ba6b50808d261d4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepElement.py": "30e3a6d7c0bccfe3afc2d779d12ad3b30f808fad3c85b3c01670110eee362e6d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepFEA.py": "b8ce8d690e084b9ec1590ab468099bd62d047d96faaeb464900aaa87ef443a6a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepGeom.py": "78e9e1a05b89275b77c9de2036b824b405a4d6fab436a6adb4cd974282e0e8b0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepKinematics.py": "715af9df003c06926534867b49e5396aa390deef21bb20bc4a6733e6da159c4b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepRepr.py": "b3745183c6283098bb26dba8585f191e48bfb1a3466a2701599c0c90b974d804",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepShape.py": "443ed372b6295d29db7ca4c6746fd0a5d7ea9ad00a1534aaba251dfbd20c663d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStepVisual.py": "5210998d218e3b8d5c2938220089814084ae049c21d6e7a1b9f419f6ef3f2388",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/RWStl.py": "e49ee4a2c11ff01536d11e12f6a1b0a3531ccc8001865875a2c689551dbcab13",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Resource.py": "e64fc98371c827d87d3ccab1534b39e115ba7947c4203b6e9a6d833d3f57bb49",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/STEPCAFControl.py": "6c4c9826a66e95395ecdf0ea54ade2d40666338d09b8047757567fbc979e3021",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/STEPConstruct.py": "8240700180d767ed95dc25ccd9554beabb1478863a3f3a914fc7ecd74d3b883e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/STEPControl.py": "14176f02de3c743e2480adb6257a2bb0f7dd57465fd82d71da46bfaa91a6d655",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/STEPEdit.py": "81b755a3771b32a4a1172aedc212a6b18b075146f9fd2441a181ff1266d769f2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/STEPSelections.py": "54c710cad5b82675f8d6d1b192acd2d321fd78f32b15ed8e03e99a9616f00445",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Select3D.py": "d4e9a2706e8665acef3139d789858889bbda06a7be5dc604a1c77ce45c3952a4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/SelectBasics.py": "0c6cf61252563442341045adb864f4d1df3b1f7beb505e35747013e79cbc16aa",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/SelectMgr.py": "f2ca521cc96cd089573e8d9efd7edb8def713eda8b65db795cc684b58f4a3e08",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeAlgo.py": "043e62fcafbee8b6968202e19f8bd36a4ce2df473dbb97be84536d89d4556149",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeAnalysis.py": "7cf6dc25d0c7f9a0b1963b35a951e63a139bf98678273a932cc4e2819a0c5c34",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeBuild.py": "422dea22e43da232ce7e331b9cc92ad0330cd9fc2fea6fb4931eb17512f9bbaa",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeConstruct.py": "d8c3c8ffcd07006541cb10a62923ec741e2f2b529607d7d4a390a88cbd29b260",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeCustom.py": "5531e7a4f26d9b2fea08daeca198a0fe4433608cd441479330bfaf6d262cf23c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeExtend.py": "88be6b322124b35cdce4193e1e9ed5f88e137ccd8f0f0bd3d038fd28f599262a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeFix.py": "adf06b555f8618aacd7ebd8b63a22b88369ed072f72d1753ba64e84196b71acf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeProcess.py": "b06f3df3b822993ee139670ed2a3ef992abd349b76e42070dc9c47922eadc83b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeProcessAPI.py": "483ef52aea68d20937fbaf5d9c7a472ef5f9db811e4558c382806073a1912b6d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/ShapeUpgrade.py": "3c0ce0926c1a26226db1e76f0082e667aa6bb787560e36753c1f6d685bcd9f4d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Standard.py": "81a5ccd1620db2f8859d105d808275aeaa3ccf9e1ca00b0fbd7ccc28e94ed8ef",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StdFail.py": "15e4fa4ccc2b52cd79cbf4eb876d6214633d705b65eb3716b60835c74ef2eba2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StdPrs.py": "515bd4115c689a98ab3d39e47a2df931160d0e99fb60e4a53235cfbc04abd675",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StdSelect.py": "209d290c9b3610da7370eb561637fd031d99a1390a96aacec20810da0aba78c2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepAP203.py": "ec944a3f32b6ff61931503727a9c63c9eced9bddeb00b5c461f1a30ff130bf41",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepAP209.py": "294f200189ef6e94eddab24e9322895ae427be5db1f81062eb34cc9e94260d60",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepAP214.py": "dd70e8a18196a86de1339eb8aef3202e73de62cc9d77226729081eff5054bbec",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepAP242.py": "b84f191bf5047b0e6016d4ec0bd4bce3504f94f2027301362e60c603cb1e5496",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepBasic.py": "bfa70b38141009222759ef6ac377745f58b435c785b24263d1c42f8f9ca1202a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepData.py": "347c10b78cdebc5d903fa2728a4d9979e6181908fa243914a0f4ad656284a5ee",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepDimTol.py": "c6f98a0faf5cad448d71b3003a15f98258090f51c73d9478c5093dcf7954960c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepElement.py": "4363acdcc32990d579249e47ed31d5764bc73aafced10a5853cfc5d8fbae1901",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepFEA.py": "5b9027938623d9bb60af67aec3ec02ca8fdc0a08a8d4ada18b1f956464c52d63",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepGeom.py": "a895778ccf23e1cc6fe17f84efca313f7cb8dae9134adb81985fc0895781ce33",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepKinematics.py": "3842a6e0cd7810af30c9d8d076510bf079366a2570b80f5ea6d8cb3181944ec1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepRepr.py": "0c8d4b914211ed588f12b39d2e66152e6c154cc7b1f35f9e6fda3ee9eb736b66",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepShape.py": "887656d9810eb927b593f55e625f2174be2d2b08753cb27805d5aae6f16dca18",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepToGeom.py": "5b03d3f3e3b4968a974726409b0a408be227fb585cb10e5e32c8c2896f768552",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepToTopoDS.py": "c6b33a2dd0b1335055e788e38f396b8ffc04076914b355768ce570dcab9a7691",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StepVisual.py": "115236745ac7c9e4d98e0ba0dcc81ae465ae0bc516e597d605ac8c101b9769de",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/StlAPI.py": "49cee786ec685231e4e15ff1322eac359b1fcbe99876761c0a8b456c85f36f48",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Storage.py": "dcc3ff768de400e529b9c208070fb39c89ac274dcbebf137c22c364992e99ad2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Sweep.py": "07590f6b73ed21f2df026c23a380eacfc622ac4da43f76b3af8f2c9b39157548",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TColGeom.py": "7184576d123f78aa7d5c7e89d3df1d2625cb1ed6f8750023bdbffbac09ad9185",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TColGeom2d.py": "aed435110420a084277879d26222dbaa4fce2bae6837444115ec3f8677eb5fc4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TColQuantity.py": "354dc6fe4f3e8100707bb496885a2239289d3762261e89b2ae8f68e17bd8056a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TColStd.py": "1cf64fa7771f0dca8ca0a1d86466c420869e7e977e56567fd842c180ef221985",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TColgp.py": "dba06d73948452c2de16ff8bb3447d0901e5b1b78466b2b2cb3c6053f5c5bc71",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TCollection.py": "e97e5114833e14bba179a1d0f0bb1abd1b9a7e5b7d107cbc4ded22e3e60703c5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TDF.py": "9033760b927ccf2ff7a1e7f8f40884bd908ad401ceaa9ddbbdf10fd22ca5858d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TDataStd.py": "ff0a2b1ce2f5d70e6c89985f10898873a5928eb35c87d8c5c1f501430fa1208a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TDataXtd.py": "3733b4850f505fb9645feaf8a8a980b99846164fef35796b53d80286c5b00e70",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TDocStd.py": "a047dd2efd459373b193c45dcf239e3d02f3580a7bebc0101f7566d62e211140",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TFunction.py": "6b55e39c77c0ee126c1a451890f885ff69cfca54d17b33177cd5eb5f5847f74b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TNaming.py": "402ab754e6f790b2aa43398b5c2fc75e5da318792718cad0289b23ed621172bd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TObj.py": "92d371b67169a7dd9cc9de1e9520837ae1357aba8cee2e55db3efd78a7f8ca6d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TPrsStd.py": "d84116a0e7dc73375f700afb2624cb54a0521b91d7b51b7641378ad3814ecaa3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TShort.py": "551a7d9dc88c565c6dd789f5b20c117e8025920f306a895427872eaf38d7f203",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Tesselator.py": "3937f2afaf1b1821cc261ea249fe966311fe49327b94b7080a87e6e8106bad8b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopAbs.py": "d7fb9f642327ba8a152ffbb4eb1ef6f81140796613daf96f9bd373e82f2f3200",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopBas.py": "001077b6e0977469325bad934bde25be96e53910f02d2458121cc4d33fd2bca2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopClass.py": "ecb6dce32fa3871533c74616fc17dcbcbedca9ed087dc0763b857a7b5b684f80",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopCnx.py": "e22fb3c9901e6dff22c52cef24a34c3a24af62e691e3b0c982fb9267d172f4b8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopExp.py": "c4a1afe0ee0c152e09c7529e52831a8cf4985f17673673c33bd3f032e64d08bd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopLoc.py": "03ceae1688bcda1d912394d6fac611fd71314f29eb587864cef83fc4d41f453b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopOpeBRep.py": "89cd1b44011c2fcbf52b1a73936e8ffcaa5514ca2592c8ee29615a42799f97b1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopOpeBRepBuild.py": "cedc22db4eed21ac1c25fe272ede104b5548cbc1ddd0327594e734623fda6939",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopOpeBRepDS.py": "ff905f371b9f2a673e37558abaf7f5608196efe9e072d6f2e74663a99792d0bd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopOpeBRepTool.py": "6a98108e8ce1d9f55192686b6006ca5863c3a5de6fd4bc7f3e70f68fcd82fc42",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopTools.py": "c3a3ecec2c46568c2fe3285c2ffd74ef695807a78c42d22270c305800e90cff3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopTrans.py": "2ffc801ee8dff4133c6254b3f252d24a2152bed868b49bac10a107434aa08797",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopoDS.py": "08fd0dae7ba997e99b8af1fbec02f8377ac69ef13cda3385ba3f1e27f2d0893a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TopoDSToStep.py": "6c4afeffe1c18a81b88392711ccff6fb8bb351b16fd4af69527535521b6bff6d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Transfer.py": "2e12377d4c0588979e229c79492575ae14efee9c0e71ec01b6dbd2202fb113e1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/TransferBRep.py": "3ff4e9a712ae4119ac28f864cb9d25ef04dc103ada50fea0408466138d6d3a46",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/UTL.py": "7ea863bc786c6bb6023594326849da002a2607883b3d10dc87849a505f5e4c28",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Units.py": "449686f61b175fbf04fb2964d6551a6fab792b5d0b87d8780dc760a3b19552c4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/UnitsAPI.py": "7992a706956ca1ce3d9dba00c7047afca9c79d186de031e11910e83bc3c0f239",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/UnitsMethods.py": "5e79a9b18394ee7d77ed8c614c43642b0b0c730af1ccddc41fa19ea5007db9c3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/V3d.py": "cdf0ef0649d5b517b6cae9f19a01b30bda590fe5e1b56450f2b671dae05988a4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Visualization.py": "c2036c2e6f90b6136f5090a461eeea40ac914db695c7efbd7b2063906441c619",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/Vrml.py": "8fa27d29287d5883c01aa647b08ec6c41f2d66d9739f7c6528f186eabe8f866c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/VrmlAPI.py": "4dcd2e624d42ca80ab41eedb7dd08fa645b3a9ab457424e64deca4fd760e19b3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/VrmlConverter.py": "f0d8282a822f27fb6ed157a65ceafa29168a59083352d8a8b75fbe2c3f533bd4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/VrmlData.py": "408295261b69dc4f2d3e37387bbe980dadb664a9b71a78cdddb5b978451ab9c9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XBRepMesh.py": "f18a98b93b183ec59b49aefdab389e166b811aa5fb48768ffa8faf11e1d4d03f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XCAFApp.py": "d038d806dd61f7b3f65c4c80c64f249b44c6f353e57e5633362aeb81a2b9e7c4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XCAFDimTolObjects.py": "7f59f33c9f9975dfc78404a3dc9976391c6bf3879a489cf437751211e054809b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XCAFDoc.py": "713751ee675d3f0bd305332a9766d8e62c33486b9a6c119bfa922491b3a12af2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XCAFNoteObjects.py": "69a7022ae2b0ccd38249d445a32557b0d28f9ce69dfb8e8dba044430c49ac118",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XCAFPrs.py": "d1cfe36fca47d9e9064d87907086c7ede8f1b57b3f21b93add59629fba4bb38c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XCAFView.py": "e28e5320617852dcdfd562c1664683ac0bf9e46781675144a73495abb1247438",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XSControl.py": "9d9a82667a35abe574bf23edd18c23748774ef0b468af221d8e6427691927d67",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlDrivers.py": "410498fb3908af9be0510018a7924aade6875e7a9976908f7243612aaec90200",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlLDrivers.py": "6e14e1f9e626034470f284eb9cdcd8c48cf21d6323710512cf555d0fd53cfc87",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMDF.py": "08075ce84174f60b254c964b4c802e9eeebf34cbed9327d9e121ea03a23e4d79",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMDataStd.py": "5c1487a0009fba9d9c59e85f78ef9357a10ab381dec67243b540eca1f6ef5047",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMDataXtd.py": "b4115f51bdda3eb516acd777f6503bdc05b9a8748257b3e51b8e127e7208a618",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMDocStd.py": "fabd2ba88f91d57fe7772ef6b97896e85a48105382e8c0ff67635a026e30c891",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMFunction.py": "21ea7239325c10fa016e43988c840e20c5130db390d3bc1a109eafdffc9b68cd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMNaming.py": "9aad1afdd09b3ccae73427763cca038ecc3755a8c69b56cf2034826ecf3923fc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlMXCAFDoc.py": "df9adf075d85d13eae78086f1473b39a76c864bd9640e8527fe86991a43aa941",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlObjMgt.py": "b33afcfafdecc45d461ebb16152bc2c33445c6c7307d865edfb5e2b9683c4d14",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlTObjDrivers.py": "73e3d57d40cbb8a76fd896fe4c62a2243c0e44a4705608ce56628eb8870f5d4a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/XmlXCAFDrivers.py": "81e3a9889fa0e4183c529a853cf130af91a50b3fca795432d90bd6a348fed56e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AIS.so": "0b80e5b4b5c8dae18eaad7b502295a750f04b56b4069deb8a85d435ebef431e8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_APIHeaderSection.so": "7dd0877976409e439dbdd5b55a5fd352a846cb25d303f92958302d41c23cdfc9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Adaptor2d.so": "60457165304654ec52510121f1b2ed81915b7aa59c6d5c6a951d37c458857b85",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Adaptor3d.so": "9383321bc4af8cfa3c9ab3183b7370cc1486d5f3b7d3b9387826a3a7773d0ed9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Addons.so": "95a4ecc1f69b69988ce051e81b06cae1c756922f6761e4f3b05b62555cf4aad8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AdvApp2Var.so": "5da7e7a93b1b46e16461555f50ddb136f80f1654bd4d3cd4ba43f4108d7d4e14",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AdvApprox.so": "96094f9d0aa113cf482efd3741242e31a09cd31150f750f68470db6ec086c4ca",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AppBlend.so": "f52c38640ebaf5a8d3dabbd4dd051bab687ff191d2da0a4e9a39f817102ba644",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AppCont.so": "eb8b8083ba6258f6de863638308dce794f7f513250ab67d37b93a46e28c0c883",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AppDef.so": "c1dfe9b8df087cc13006469a8064752918e092a57f314035dfe397247c8084b9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AppParCurves.so": "24f4d91f937f482338f30489412e4e16e2fd99826a410ee08e77cdc28b612a03",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AppStd.so": "3dfe2b2170f42339f54c0e2672cc809317f6559050412af681a03f939547de19",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_AppStdL.so": "92e5cc99583a189ce8c7af1635a27bef1eb11e64d8dbc1fba3925c1b038aa2af",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Approx.so": "9efd3bc5aae5479d30eeaa62754311b7ce8372f66f29dcedbedbdd8eea2f63e5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ApproxInt.so": "9e55c3ac84b540239000532f6f9630168b2748eb40a2f9ef3204ceee8c0b6545",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Aspect.so": "12c962c1bb6e4790b3b84beaef2512d5a1e24cb4e58929841880dc874b402b8e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BOPAlgo.so": "bae0461116655069fc909905aaf2a52b6c3d106515745e19ca47d4a0c42fa789",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BOPDS.so": "c6cc4a22d553a5c02a88f24f4cc79346ee65491e5ff41078a56fa07b591b5cbb",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BOPTools.so": "0333b561c2cf00d14f2032e0d68a9e0b05ade31b3f61822dcf12f0fa2da2c09a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRep.so": "0c5c50eb4e15bd0bed0f52ee901351cfc8b1923d7cdd80669f2116fb30eff310",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepAdaptor.so": "7febc53c19b9fc6e3ccd80578ad345c707858d406bf5968cde5d0fc8702d3304",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepAlgo.so": "2319d897bf4cfd3bb191ba7478de0c3ccd8355a8a76e971f1dfda8a311c6881b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepAlgoAPI.so": "fcb9ef352253d3ac36cbfad71248a4a54b396ee1dba0c15206e010e8469098e5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepApprox.so": "46f3089c84deafab845165400ddf13d7ada60b67ba9cdcfa174734c2c5efc6de",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepBlend.so": "af4b66cd12813611b397de8529246d1d0a4b89ac6de96ef1e235d4890fddbcd3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepBndLib.so": "705ddb8d5a4acb55c0eb12e95e802abd1d03da18b65d8b9b550fd424b37e7c4e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepBuilderAPI.so": "395bde8860df0ecc86b3420912c9dc590e4d8f5f4f28828c9e114ec637337ebe",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepCheck.so": "4af428b5bd4bea26277ba57e417b8ee7309ecafc14f9a1c84184b87fe7373483",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepClass.so": "8a4d9e6a052b283a9345aa24ed70f6855cd273237023e4c65ca7cddb37c549dd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepClass3d.so": "3dfb97774bac3b5519a3c491fefce0029578967a00609bc576767df32d822711",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepExtrema.so": "c8f80c6068ea6fd716d47dc787e8943633c9dcf44362c212aa6834608e26d82a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepFeat.so": "3cb63ea71fa8203cfe736a4bbec262598d714040c2cbacdbb17569a1de650bec",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepFill.so": "c69c054390b5a64489bacffa7eac303b805ceebd6bda3307b48b233468d7d64d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepFilletAPI.so": "26a81a9c1e7baf8b52f9a267f971597e108fa7264ce5f5e0c5100a7750a11124",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepGProp.so": "8c3544cb9c9b04f7793736ddad12143d6ec7698226e4cc39c8ffe629ec7e5410",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepIntCurveSurface.so": "98f9b23fd7a0339a59bdf9c445d93da3574d9d088b012585f86407539c9d93ae",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepLProp.so": "720c95cbfe0cca316d5f59a861fceec4eb6ba6a2a2cd0b77ea83469013cb1c32",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepLib.so": "f5376cb8d8c2a8c9b032170c3f881cc3dbc148e0899a2231f82423df82b616f3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepMAT2d.so": "c7507793e031d806ee7db5ea28df08f30496cf8c959f1da9b26a91f776de517d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepMesh.so": "bdf42d8ceb79ba359d16280512ceca9b8db2d21b37db8ee7349d037098d78b32",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepMeshData.so": "b411283ef7f33bfd94bb781476215cf0cf410f47bd16c321492712cf9606b345",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepOffset.so": "ac48f41b1bff0c6f300118be2f542639e4187d93a2ebd7bab5e863f6dcec1694",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepOffsetAPI.so": "93a81ee8fe44d99b053035cf610c184ce48b009901da6ad4b1bce252701b4489",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepPrim.so": "a333b0cb61b1ca5b0c93da73f717c94bc47a234724b1d71c6bcb7521c13ae0b6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepPrimAPI.so": "d912953181e0304dc80929c2091ecba3a0ec5ee5a296678610b569b2abcfd496",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepProj.so": "3884b69a288f55d072363803c2dd10d22455cb8c26b90cab93ee8291bc50f0c8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepSweep.so": "cfb63f7b7ab4a55dbf24e1854097188a85d33f394ab2db354c9bdb6158441564",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepTools.so": "9cd120cb952a16caf83dcbbaf24a8fa728e5b8a27724b5f2c39ebcc2ff1cbaad",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BRepTopAdaptor.so": "5ed3cff9b3dff85aa1873b2298fa39fed8ededc18c5ba57f4050107057720e64",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BSplCLib.so": "278e1aff1b10dadee496f5812d191179d4e6945871f1dc120e37cd120d0963b8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BSplSLib.so": "1b24259b35baffcb55e561b7ef8340afdc7b46d01a2c790e0527c35c6f71d83e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BVH.so": "c491b5550ffa2cffdfe14cabbaf6225ffb0e52aef947667650433b47729524ae",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BiTgte.so": "323802da2312e5523bab4518da441e3cb9f4099a81b711b3849a3076f1df9645",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinDrivers.so": "b538324976d790ea657bc8a7ec4204fe70ac7978d7b335b7dbe94d95a035d291",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinLDrivers.so": "e46ae7224ccaac5f49564cba7b61f05e665cd01328b4ed919ad675b3c594d0ad",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMDF.so": "5199361b3da8c6209ec20db0e7d4bbb99ffebc42377c87a21f01915a28a9d022",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMDataStd.so": "f1eb596d22ad7232c8817d77448c55167964874ae048a6449b45eee578bf8804",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMDataXtd.so": "facca26f77472a4b1f914e0d0ce320013f274ef1ccb7f3eb307b06cefef6790f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMDocStd.so": "b352f53e8b654106d4f19d6df3647aec958183aeaf74587042bb1b684cbb4149",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMFunction.so": "c4d5168436f0cf3ae496c3a20ae3f152223a7e1520a7b6c5f513f57f2e48f414",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMNaming.so": "9b2420d32eebf98379d1d658c5c3bf69deabbe6cb6e9b44a91bc96285701515d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinMXCAFDoc.so": "881ce62ddc818cc9a7a4e906c9aef09ae33b2985414bcdcd80625a5cfbace8f6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinObjMgt.so": "7c3deb6fe8d3d5e4635448ece81229e4a8968c84748c63e7e8a0cb1fa84b839f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinTObjDrivers.so": "ece84fa215b27c208805e99581aaeaaece22f057f88c00237ad96de0e55fec55",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinTools.so": "e9008b5da875aa6bd9d1605c566eea1621921a5399153b6382ab60b5b7ea3d11",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BinXCAFDrivers.so": "059e030a94df7baa9fbf2492ae64820621c69cca061dff218f340246fe791d33",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Bisector.so": "7855e642e39168ec554a79655bdd3b49b6dead123a273399d0530a584989c232",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Blend.so": "74a4a0e5e4076863f0adb3d84878520ec28236d6a620066c4ef2fb1b748a6e71",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BlendFunc.so": "9d2fd3d7d4fe12845ade481d0ac8bd897b0bc613cabdb39224f140c16d241793",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Bnd.so": "495fb46da05a120951beef749611e6e3cc3a46467c2ac4300f82bec87c945cd1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_BndLib.so": "47b3f22dec223031dc4a7104c7ee3ad6bd719aec9e8998bde2e65f6ed93b4dd4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_CDF.so": "b86183807057258fd27addf2559112a3f6cdea116f908fd3ce406639646a8778",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_CDM.so": "1b11fa15ad0f79f2bb416d1087cae9b9c9243ee077534542d0b59a8f39f2a80d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_CPnts.so": "4263c026d757d0696ce8379627815d7b75701154c6fa86c70ed06b5f3a8bd212",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_CSLib.so": "48e0ce275b4bc461b6bb20334404705e27c1117579f4676413e1b345a56e6e91",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ChFi2d.so": "c5a6a76d681feb889abd0b7cc001ddc0b789318f013b775dde4ef87113ba184d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ChFi3d.so": "eeee4c538662b5e7fa19d2da48a27664a97df9066fc2f8cd36d330e0b156e4b5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ChFiDS.so": "bda297c88292bf48ef07b5e527c8dabca324e5d4449e932ba0516b2932d0af1d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ChFiKPart.so": "f8b08fd25615e8398e83643b6bfe9a0f95d870777eaf7060db95589a529dd5e6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Contap.so": "14a9c1ce6ff911b944bb1e6dd53af887382bb31f9bb158d7007aa2b9b392986c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Convert.so": "273d83f8abd01a4aeb3fa0abf3b41b212904438fdb1a5181982bbf5b8455802d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_DE.so": "63223458566b9f95e6e167045a2cd80af456f6c88ac43b1fed6e21e5b29f6810",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_DEBRepCascade.so": "f7d40e69f08f78d56062bba748083322d0b7b75771391c6e91866b311bae3b15",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_DEXCAFCascade.so": "3a153c38271c5ab69fe10a0b63df686a600b1857b72a765636d78d4f79240423",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Draft.so": "b26ac96ef2932745ca6397a57cbe3659a4d074ac7318205ad488cee6e2e39159",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_DsgPrs.so": "500fbd7f0b50b0139b5eb768873afd6fa42b512884e3c3d9fcf38d0a9e00c903",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ElCLib.so": "b1752c28c314b0aeaa03a859e4d3ce2cebe9f1f7e5b065cee777766a6424858d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ElSLib.so": "a3b5110bf0b95b922b99b8e16b93484ae9724ac53094e487315bf278ee16d8dc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Expr.so": "1cb3d2e98111df5031d301ce3b3b7d36e70a82bb8705dbe84cdcc4c41a57b272",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ExprIntrp.so": "21e532a1341ca5a738c6ee0a96423850ef1977596aa57ec72b914db32e717387",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Extrema.so": "1b153049fad47dd4c8295f6053084212b0be9e82527aaeff5e23836d3163c6aa",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_FEmTool.so": "4d81aee4e2aa6cfbfb5c5b582b752a4c575924780d5457f1e438692e18429f8b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_FSD.so": "e6b28f097b7ae2ee19b0f01fefdad048d2338d865d470c23e284a5da62ccc51a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_FairCurve.so": "3015be868945b7ead5a36395bf883dea33aad5dba2dc5d8b27ed465e1291e4ca",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_FilletSurf.so": "f910be80ff7053f721a297f72988a7ffbb32dc6bc9e547165d42b71617bf89c6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GC.so": "7ca9d6423682b0792f648f7a8fe422dac30f3427b65dd084868f4c60f55be701",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GCE2d.so": "52d0fef2451e201f1df41b5e263ae6a3ba61f6d96e7ede8b42f0958f458ef9fc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GCPnts.so": "ce19cf8002d27fe070e77487cc89fc209a7857d5c77d332022a0a771ad1f4762",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GProp.so": "0f42c5069ba87b60b1113c0cee79705f5be641907b90978bccc2a9ffe843ae87",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GccAna.so": "f216cdf179a7690b24a9ff46dea4d7006b9fc0632d0752f9e334b699adaa815a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GccEnt.so": "f8cdeb9b21b2f2722544f2e0b2dd9eec36db306f8e39fdc41db407da50d8e2d8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GccInt.so": "d905d5c44a3ccceb9430595a0d69348874600fff07a8831a73f6b45dc96d1dfe",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom.so": "f9fda71bf048f5c6afc93f079c4c3737cdd2680a7c30f14d66fb79faba68f5b5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2d.so": "ef7dc1251017a47163db1b79079c81ce2a69e45e80871abe3c2403d38f2b67ab",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dAPI.so": "595b743dddfdfbc9b1392d51a531ae39cfd89a8badeaf24d5d807da5ba0a7509",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dAdaptor.so": "d8392adbacc8d3bfdc270af031edabda180310ca66807536735975e4dfc59a9a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dConvert.so": "ab7753ed560cd7059ea52ec858a1953314504f2f21f6faf9284400f6140a609b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dEvaluator.so": "c6334ee77812faf94a73484cb4803f830cd3e63f2f643c09b9519b51ca9a2468",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dGcc.so": "3307fccc0040f7b41a4853a84851607be0affadea9e46ff81e50f22b4ae149da",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dHatch.so": "d76b01fe417fb11364a18ab48a17823ed617cbb4b6703a8b060c0e5353c39cd8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dInt.so": "9258c59f9b5fe28ab5c6f26293da3ff3f4dc5312e9d2850c67d8c01dfb84bb7c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Geom2dLProp.so": "ce6956f6580c71ab04f68c2049a6c3f4ae9224676748615ebd92991d55333f39",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomAPI.so": "475c3db67be95d0a238451771939ca5d711dd2e7feec08036efe7f73e8910b3c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomAbs.so": "d21479c585e241b439828729817ce518937426965da008c4ab355997edfaab44",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomAdaptor.so": "07fadafbadad0e64c91538a832ffda902149cedaa3d355271dc18b50b43d0893",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomConvert.so": "daecfd1e26b44cf79a294dfa606b140a99e23b9255cbd75c80a51c05a50b841b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomEvaluator.so": "a207c625677843ec89a89a91d25720b642a832b1315a44d7969e74a6f78fd91b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomFill.so": "611479ca88097e84a06e85f0927d3aed9b80bdaac1e6d270fc99db549734c00c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomInt.so": "e4f478f8fcff7e6626483626fcaa3182ef3327064b1ce8cc54d45cbde1fd9d05",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomLProp.so": "2fbec80ef8810c1a95ffa16fdea228f46ce8bc0a88656c6e23a52308cc7b63d2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomLib.so": "2c570b515d80f56507a0b3aca9d82bfa758dbe0eeb9e206dec574314020e7699",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomPlate.so": "aa0b2150f493855703f417bc9fe5d902ed2c6f413406a0197ec2d5ce6ad1ea81",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomProjLib.so": "60cfe258a7f1e0a585059d95025c9de9c4c4dd745db3d215f4c03b2d03614723",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomToStep.so": "91b6f18aac0b2a8a2d46304223195f46e792bf9e8a51f6259d87941d4a819cd2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_GeomTools.so": "b84b0a990aeaf8a15c25d1619e1026b47ae37585e612cbc60ff3962e5127b492",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Graphic3d.so": "161e27703471167b29ad8a1e6bf6cbb7b2b43f543e1c49c229c7ac81f2be0d8d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_HLRAlgo.so": "bf6c562088cda3697507afee0a33a0b434852174716dbabffdd9505bab8ef656",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_HLRAppli.so": "8c4d3de6f3c2702c346eb5db8801b9f42b1b2eec0a44c53b1e1a89d48ed2d634",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_HLRBRep.so": "84bbedd2838a28bb519220ab417b04a105cbcdc115e0681c03d78664c05e43c5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_HLRTopoBRep.so": "7deb91bbbdb699c59f7ac139d8c413cef4ea2e7f74ea5f73afbbdc50f9d3b32a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Hatch.so": "15eafab43d69f11980b0dfbc6f545d1bd3ec419379bf15f16e4d3d8d22545f9d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_HatchGen.so": "88da3c48104aae13e920230c8223afd8d534afe03b5e38d374d67fe060767d65",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_HeaderSection.so": "91cbb12a4b33da7ec9b761f894e849b4b2ddcc01686625ffab95045f2ab05926",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Hermit.so": "3cabfb6acd5a2fe3d1d681b40b7ddbc1260187b1a2649dd7dd3c756a817815ba",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IFSelect.so": "bc193f5344fec7bc2ca4aaf33424c8f7000b36c5b75359e90eaff4f011c0eb85",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IGESCAFControl.so": "ad42349840e0fcae8cac298ec6e63618064081f3ed9aafb04cf0657c151ceba0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IGESControl.so": "ef8f85a3cdb828da0b371963b06b18cc43fe9a5bdd1bfdc6f664f4a96abefa5a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IGESData.so": "8f86b93fe1ce96efb1f68d33545d22f2d9e415a73cf642f9bd2f29efaf5318d9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IGESToBRep.so": "a1050149da3ba86059aa778e91d6fa5a9a69a6d652e0479264042b43e0a50b1b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IMeshData.so": "881dd058db0801feaa0c56647e808e31d6806001c6fa8ceb65bdcfab53ca9809",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IMeshTools.so": "e63dbda6d758a9ed263c06722395cfe92bf5838895083fbcd484ef92a0f8dd33",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Image.so": "08024cc207dc2953d4cf8db7342fde6f36934435266a0996c3e55044d5e2021d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntAna.so": "eaf3fcb102f36c8b41aec4f6615fba00d4424c978dc419d255c5c42b57bcddee",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntAna2d.so": "0f71ecc574248feaed75b27ff4845360834b0f29906740ea2246817e3fa00385",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntCurve.so": "2400cf55ea0b7e0249a0e7f2a349ff5c7070fc1d26d8c19979efaaf078585147",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntCurveSurface.so": "6b572967172bec25e726c7449a5815fb7a55eb2b9b4cc24bde37e9f821e25ee8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntCurvesFace.so": "dcd2eca60abec58c362d7f77c1bcf771d6e6770f99ed31f50c28ccd285579f01",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntImp.so": "1e4a97fa8758f67b975c6dc0d4a952bf1120173e7c880e71aae288443f39b757",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntImpParGen.so": "fbb2507590a235acd202050b938e21f4b8256d0cdeb0022cf7ae4b7510bed8ca",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntPatch.so": "7027dbc28f6ec1dbc88320b463a07fe76caf01f8fd360f722e74f0190cde7a49",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntPolyh.so": "2b17da68e26bf8b36ad33fe6a61cafc75810d1fb134caf4bc2c940fa49e0921b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntRes2d.so": "d58770e8970432f64a603423bfd38a32a95bd2370f0ce7bdd46704a60fc936a8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntStart.so": "0e230b020a139003e5c3caacc30b031f58ac5d9fb63d47748b64d32f63632df2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntSurf.so": "7027e3bde3d8460836526017bf0803011464163e1bdc6453bbc976d0591b7054",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntTools.so": "584cdf85430dcf1e24210d8cedf5f48991ed4640a1b419a5a9ce08a6aed23c79",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_IntWalk.so": "f4a63eed5dc76b6a208a4682ef1dac3f8f645a703d75aff715a65f21525021b0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Interface.so": "aaff762d9b314dec1df20dc1f6c5eca9043b4e51040fdc0f42b39ee8cb13586b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_InterfaceGraphic.so": "66664499d22fe98608ca067f435f95ea31d1df2ecb27263b09b3942d75d79058",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Intf.so": "42cb89ed1365a671702b79580de5a82fb67ce9370d8b0ed3da0b0294166f41ce",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Intrv.so": "51006322cbbfb43ff9683eb56ff9238a997c680b7eb14fd83fb640987f115847",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_LDOM.so": "c9b29dce6b207861a5d2d459d0505cf845475fcf6274aae5d8453a131c0824a2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_LProp.so": "d72e59d47fd0ec7d83d9e41e439ac937f72bcf686e1db9503f28049e78e78037",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_LProp3d.so": "99508d2105f3b09d007ef5b8414a9f6b1aa67453ce2d08a6e34dadb90c4342d5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Law.so": "444d5d62180ca2cc75b92800af044f9fcf01c92d7954283c57c1bb83f010fe7c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_LocOpe.so": "fb52113362d80eca006d928a1c99ab45e51dfee038319c2accb8dd82554847fd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_LocalAnalysis.so": "b9d781ceedf8f4d20c0e621aadd7cb1047dc9528715146eab8f08703eee4013b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_MAT.so": "6ba682affafc1f7d49f99f15817946250e2ced9eb8bf81e41ea80617d065b02e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_MAT2d.so": "b7246bb869aa94351e0c964a32cc9b002638ca5740d84899fcab363e28523acf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Media.so": "8ae535af8b4406541f78abea77cc4a90cd24d42f493721e8a527d6c8e95b4380",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_MeshDS.so": "d9c33131d3a84c0dcc41d0124098e16158a35e5723e45fcf05bb8700be2b9bce",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_MeshVS.so": "07cc690f5b802d25f8c6b77366aa2127b5ac3247ae333ab1cb91b03734925e61",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Message.so": "3996d3ba9860c2d8002874993116ccfe021c16967ddd2c0f9c3a646fa1e464dc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_MoniTool.so": "423d5972dae1b7373d4b89099e26685ba900abf6d36e295b596d513753aa0b3f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_NCollection.so": "b9b14d94864fd0cdf24ce639902de3aef331d833aaabf55f5b13b798aed5ac0a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_NLPlate.so": "fed3f62f892d823b957bf60b5c0231c67e147a797f09774b30d4991a5fe4f956",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_OSD.so": "48d21e456ffaacb9760e1cb6753c0249a666c7ebfdfddda3aa01e3a6c042fb9f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_PCDM.so": "98444f942155571856f773f4a922c89407b14fec649baa76d5790da9ed3444f2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_PLib.so": "cc38ad685360db41d380b670631b31b2b0d19124a7161d90b4965b9753778908",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Plate.so": "cc1f2c0b74fc98affe0cf0040cd99939900ac1099d7a2aadb8c0df40b987945a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Plugin.so": "360d5fe15bbe32292eeeda727042b4c7fa39b7e12e1855f0ae2b823c369e08cc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Poly.so": "487a3ab474b05ec05cd326d574b49522dea2bdd826a3ab4fd046cdf6a9b9b726",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Precision.so": "5dc49e005c7b7c49fb95933017116140daf8d5e8e567b62ae50ad659cb8b9a3e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ProjLib.so": "6c9cfc814c356db7836dc49cc4d66c812767921442995520650f8e4c915f3d16",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Prs3d.so": "11172e5fab5f1993613080466dbccf79976f1b75e03de1eac261433f6eb3f625",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_PrsDim.so": "facbdc10a9047b1dd2ac2b0dc905f6d276736af53379e8f9851f39ba5e842b15",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_PrsMgr.so": "7f87a24be23070e3c0866217ac4272b612d08437ae6604c1a4752fe648b9fa9c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Quantity.so": "84019dfdedad737b875fa689ae8f9805525413a00945e3d8146a51c2c0efa316",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWGltf.so": "6b3a7db3ab40cb289c15ef33a625bcdc9ace4a28e05ea2bbe304cfe60e7c10de",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWHeaderSection.so": "34f40d783188ca064229da3841fc980a286f1aaa9475c0d2d5f090623e174ccd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWMesh.so": "1eb7df67c18380e9c67fc4013e19772df38ac0c80f58ba38b8b76673bc056073",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWObj.so": "09c3ebdf740344e2f96abcd5038ac157c4a557239ede454fbfa1d1706530dbee",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWPly.so": "33cb823353cbc6c4555b3bf5773f407892736edcec05ca6482c90efb89bcad56",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepAP203.so": "91f04fd4bdb411b7375b0ad578903333406acb1d8e836a30e67a44a1391cbe71",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepAP214.so": "54f852a6805a1edd340b507c3045cbd27a687e3adb29c625e7a88799ccaa7a98",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepAP242.so": "181de52a88d60fdea2b1e35cd17a48b91443e8f5b5d55c6a6e587c977d4d9037",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepBasic.so": "f6abbfa10a4b7033e882d5e989883b856537e5a6d7c3729d1086f2b96b0416df",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepDimTol.so": "4e5fd0a5c7648be537fedfb14e855cef635054e51714adeb20bc66c7c9748f8a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepElement.so": "5cbce9c785c76301377aca294ef5ffd5ca1083b9b55fe06739c8037cf9972e5b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepFEA.so": "64d1f464b4b4ff64431c16113284d9bca3e87fa79904c72a84ccf414929451b2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepGeom.so": "42f9ad3ba1515abd9850dde458c705fe6e94e80994945646aea02bffcc076514",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepKinematics.so": "e478b10b0662e80a816aeed030881201372cd6e1dbd14117e4b460507c0e4f5d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepRepr.so": "dcc3c5080fe48b195422abc3dc800a7e64974a48694807f5a853ea1422692235",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepShape.so": "f0930e0d5fe9b8cc0e07777b42fe6119e9877b43d76b5089b1bebb41fe04abd4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStepVisual.so": "9eeab6b1ad6cc8fcfc88e1af66252f8605e01c298606b123bf4f6cf9bde9cac7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_RWStl.so": "9e781b35cb8151f87a876ad8d2810941f6c8ae8697d62cc7982f4e4fbb1e8c0a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Resource.so": "414f7bcd8fe5b9bec0d3a1e211c513d35ad87612dd7a712da9cf225290e6f0f2",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_STEPCAFControl.so": "70e38406eada9a8320259e3360b07989206e63e5dd4f102f9e625b41afd1fbcc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_STEPConstruct.so": "b30ddd633127889bbf18f45a327376203d0640a9293bd8f7ca0924028f86a99d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_STEPControl.so": "f830ddd47e80afe8656fa4601d96bbbad93bc9f1089997d9bfc6a78f3193170d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_STEPEdit.so": "0ae8e1101f0d88522e95257c0c50860ae8255a962ba882633a8a57f2567aed0d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_STEPSelections.so": "2ed9aeca260c8f55298ddac8cc12ebbd9c207a8ce1af557be64c766661ceca87",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Select3D.so": "c968f9f88a8e45081593d35eb89882ba2d4706a74479c7d471343928f6ed7cf0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_SelectBasics.so": "25476e4ced9115d94e2aa3b365c1ce7a4374243e222aa07e1d688e38d3b256b0",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_SelectMgr.so": "0d62669c2058c497064edc6d97d3cacd67a24fefd3710838f0c402d16066c9a3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeAlgo.so": "71a8c1759082c4d080eb9abcf1748e8d5cad912ae1589b88f51497a7ab380c2f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeAnalysis.so": "d227486f18c32dce1d13a305495a0354ae4fdfe605b7f210158ec5c516f77180",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeBuild.so": "ed91f25e5d6b01affcaf17f7815491bf25d865de6c0d1f5ac54e5a6b10ccfafe",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeConstruct.so": "cb74b6300c6a74bb8fbab813801ee87787587173532fa02ca12a503ddd174081",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeCustom.so": "0dc38f211a4d1891ad3e7c84b78de666b4a470770365b157735b3f0d6e2dc818",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeExtend.so": "62721e97434f5f16e7bf9d02a5bf46f96d72dd932ad11598aa620d362452f2ed",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeFix.so": "bc3bbe7daafa5f4d191d09ce5225465676128a0cff0ae06dc3d49a3793228e02",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeProcess.so": "4ed540de97849a53cdb1eb4c9e35048cc6c4d80ac5c5dcb3b01e179eaf753a76",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeProcessAPI.so": "6b515e180788659a5a965eaf8a396a7d26929eb319eac7b2367e9954b8bf15f3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_ShapeUpgrade.so": "4f158b67126207d82cbcb36226fefc4bb8724d6fdf97bf8f360fe80330d571a3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Standard.so": "0bfc44beff2a44ded4bd905039ad71690af2a221b1915fb4a9b6fa1bff3fab35",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StdFail.so": "00f278a400a347716179e02f0787ac7c416ad74d14aab27e3c86163c2ffacd32",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StdPrs.so": "941e3cd7681459d35ab70f30d34b2b564b23e276a20c125fdbf67dcb7d67ba44",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StdSelect.so": "678f8f81cc47d639b01229e886c8f19540ef6d120dbed380c2f3b7c042dc41e9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepAP203.so": "fe97f3da3d678a187d52c64f6859bf7bdba8119c8938248aa6b2a35be85ac562",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepAP209.so": "fab52023721d8cd0a47a681ae5dbf27b1397db5412e82f9e23f05e3896b0f652",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepAP214.so": "5264f3f9c330aa6510e49b15c4df42e34fd5f11a94937db282aeba326919b8a5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepAP242.so": "e442bca4a6c7c95bb16458ab39a4b4656e8f1985045b957b573687bbe70791e1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepBasic.so": "811faf91968a1765a9798550be06fb1530c1295d2c89dd9e8f0785766dd8e808",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepData.so": "a0ea6df1d4c04c6fa7df58e639151a25a1d4b4804b8053a2ee09cbcbad43c80a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepDimTol.so": "3ba8c8830542897dd92faa15f852d98fe6c1220df5b64e72a347362376fcc5ba",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepElement.so": "eafb7157055d51413f36c72e2324d072b7dac0c62fc81320105d56a7607b609f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepFEA.so": "745b9451a87069294189bf8b7454fa2abc117f8e9dc9cd4b9563efdf48acb7de",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepGeom.so": "807632aa62590445a7e52a0ba81c58d9cb053fedb4464fd20e1c80b29ab08e92",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepKinematics.so": "d3d6c7e992e14e3b5c0b9623da47ac3f4dbc7da88e1e07538bc706004d817479",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepRepr.so": "1a899c33c5c5937e66ec4d1a7c832b5c05e1b98713e84df9f7e2770a1560eda3",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepShape.so": "5cbbb96ac23b58adead973e6fe9b32ccb9ca1a002db78aea9fa9f460d9d80d5e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepToGeom.so": "537fa248643b4a9fddef36f95fd62123f1a0d40dc148ed5baaf0d5fafe2eedf5",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepToTopoDS.so": "806a9c01fad44752082a3c80faa613216319b8843b4b60f3befb080331f0ece1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StepVisual.so": "443324e236012d4fb367733eef1b8f17067356a156449ef874f3075c9276e293",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_StlAPI.so": "4bf4ba62120091a720417179100c189a75608d09ee67fa586344ad2f2356df96",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Storage.so": "3cc352d904b1c01bb2a2b7b7869c5fa2fe0ff00100940e1e5788b21334308011",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Sweep.so": "4f7fbe8a54259362a491e7f3a67b185e5bb1c5fdadb96589f69eaa2d93604944",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TColGeom.so": "12a5317dd60a24b3f465d41df10a11988c3271f130aaa3b0cf5e1bc137b6fa2c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TColGeom2d.so": "09e9026b3b12665be011c55844887322c25db5f02704ed25bcf62141094640e6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TColQuantity.so": "23d6934f74a78184de4280c325517b94e31414ed8d47f3144912c9a6002e8734",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TColStd.so": "64c97e95cc84154ca2ed4d3c01e6bfdbd5869990e99af2c1d62a34f442bdb84b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TColgp.so": "5970bec8f444ea8f08a6843920ff094493ace21b51d4fd7e6d2c0075bff31970",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TCollection.so": "7540f28ae7cfb40d7943d65c9f8b11bcda7c1e8155835ecaef8d47f026db1f16",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TDF.so": "5453ccdcf1b1a88d8552a853130b2e9e8e78c7213857d724eeac39caccc6e129",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TDataStd.so": "3aa22a44e5a51bf2b0e812215bb46251ad5303e1c0a01389fb7c0b6b7daee7bd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TDataXtd.so": "0c9949a27da8a02c36cfeaa95c84b702d9b7c8b29ff11e5ad6000056f66a52c4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TDocStd.so": "54dac3d44ef6d67ecc28eb36275234e3f27ba85cbc495208ba5dd6cbf0153317",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TFunction.so": "c0cc92eff70f24c1058c60d9d990d980e6660e4143031eb0be5f2eb61e552dfd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TNaming.so": "ba797044e252dea62214e881e25b2d35beba2acc79e3c226a21064237ff79db6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TObj.so": "dd1da1838ed434c44c7010c33dc79de440fae80582e8e6b4ec57cd1fa3eb3afe",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TPrsStd.so": "f5ea692821fcc91a8c02311eb79a7fe0eda7e2eb68a8071f90adcd2261686d4a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TShort.so": "34ed56166e6eff7ccdce389797256851d7c27f29171a8456a06c56458ef9200a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Tesselator.so": "f8cc329ee3e68203afe5c8d65117b1414dfcb4f910057f9f6352d6b94b27d47a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopAbs.so": "1f59c3618fd692f83f38fc6d8106b2f19fed29b7cd073bd65c3ac4e69a704bcc",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopBas.so": "6eae0f9f0f6a8e4c860842b453e1051fc6283ba11e08d48403c585dd6b1f1161",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopClass.so": "1267a70a71af0992a39837c89aa85ecffbebd5f362ce60200274ff965064a55d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopCnx.so": "a3fed3d9a71719e5a6ecae4cf6db03c1ee45f51b0c28f806cfc0ffe12a18565c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopExp.so": "fda345b19175c47f62e0ecd62db2378718bb652c5c4c0cf43f1515a59180d416",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopLoc.so": "86cf677fbecb076fb605c7eba0c59f44de4be0cd3e46d75ce9ba133dd1fc30ce",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopOpeBRep.so": "d3cd6bf4265b4f7f694f31abf7395800cc86d9434d85e133b92d3ad9d9bfa9eb",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopOpeBRepBuild.so": "88d34e219cfb42976a758c35ead9b4deabfcac46740238127554eb53eb973dd6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopOpeBRepDS.so": "16308e724e5f6652cd28c98157deeb479d6b535efdf89efc837f675339639023",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopOpeBRepTool.so": "bff53def6d0fbd9c383faef37ac5efc37e85131ea5b8b4fce977ef36b887865f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopTools.so": "96ae340ea25e5a9975b00069ba303c4718607d35df6f6de4e1b9dd7ff5ca1ce8",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopTrans.so": "c3d0fed744ad402a1c063c9e8727fb998abd372df71df2a7b1689e8c81a9428e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopoDS.so": "7285007c38bdcaa9712585d6d8050ee749571ffb337be82dd14b3802c84acf29",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TopoDSToStep.so": "ad7049952a798868a1ef3f9ae75f82b04a93509965e9676964a19476c66783ff",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Transfer.so": "1fbf7b4041f74b639e5270341f82f6587047bd3d5ca1a623a6282b7a409beeaf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_TransferBRep.so": "b167ba6b1bb067394511f57404b19b32a3e8e1bf6d02ef1eeaa7ce569b73064c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_UTL.so": "4ed925c407bd0df3b6a897bc934ede46ad1e93b9660a41a5bdddb6d70b65c900",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Units.so": "34e92127a83eb434760b8c235f71a456c710d74b0f2d88ad609aec907fa1546e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_UnitsAPI.so": "c50e7a8da744a93db0d2de9d563a9f767faf0308ff010525f103beeb7f02803e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_UnitsMethods.so": "2744ac8db8deb96ee43e10a855f1a0e10ebd9c764fd2c3bd69f7429918b770ce",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_V3d.so": "6d283516bc3118a3b51704938cd80cfcb3a44b00fba8fe1a036d49498037e7ed",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Visualization.so": "09b15efd638c5b4ea4677e55ce1baddfd5e14064e120b47b9fe394b6baf34f2f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_Vrml.so": "0697a7e4e7cf116720edbaad34725c797ff9be18efd1095d0d04617cb7108a0f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_VrmlAPI.so": "11eee87a132a1190782bb68ea31685b64cb453ca3a5cee1214d4a63eb3301f48",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_VrmlConverter.so": "1062f33414f6cdb4620a6a9eb9b1c0195bd4520dc98ac7b48b6b4b90ad700503",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_VrmlData.so": "2e7d440ff105f1491ade445e5f77b6f90352a701e9c88825e9e3c66bf226e5de",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XBRepMesh.so": "19d69c1339af886671fcc28345b915049e8283596bbf37f4c95daa5e07c23c33",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XCAFApp.so": "60e6a8afc42a4980f75ec45e67c8b606c762e4ab4e84a5ec0a21f5aef104c344",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XCAFDimTolObjects.so": "677b76beb615ee6619c6febac13f62b1d458df86dd438cd5918da92df47c2ee6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XCAFDoc.so": "47317641fdbb575a6bad06910a4c4ddb0f5a5d882e34e1ffbf5b15f93367b85b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XCAFNoteObjects.so": "1ed65ac36a22d23bfb14b57558688e8b7754fa076e1adb64fa1e5363adbde839",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XCAFPrs.so": "c2385fe20c96c5e8fee2f9210261fec6abd5f047de7e006ae50a74fe6122931f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XCAFView.so": "0a8cf59714f1cf22a00420e6c14299b7ec274d9d621c98da8174e98b29a71082",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XSControl.so": "6135060dfe0f769afeb4a993170f7172a7d8486b32a67c7470a84203259392ba",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlDrivers.so": "cfca744e9ba56a1ba6eb0fa5f76ed2ddb7bd546c62289930f90ff2b55b85194e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlLDrivers.so": "fca6316f4e651e31731cc61698aae9542ec029a4d7cd69034a438851d6bf7446",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMDF.so": "5640efd270a23383f55b8e75f9208b384bbd1ce3a092b5f02ded38171b3ec70a",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMDataStd.so": "b2b3dc050cfa2f63c8d9976696e53f7de1a0b84bd3a894bf197e2c8097b3131d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMDataXtd.so": "bba49856ab0e235c822f524d0a8054a404a5eee306072dc6f5d39593a1c5e3dd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMDocStd.so": "e0878075af7f14fe79cb06ae9dfc5229b10f71a07dfbbb02a86b343087f0a4af",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMFunction.so": "15903501c5e478a64e156dada7a0bc918ad079c34bb2686b92f45b3a6faeb49f",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMNaming.so": "539e8a64cd4d10b393244a7967e5458d375e6695af5acf5466ac47fc7fc52a74",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlMXCAFDoc.so": "f25c72284b4e8167f5555734c71ac513d1365ed4be73ac2aab1be51aae99a0e6",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlObjMgt.so": "599a8d43273104547b5f019ff7cc2fe764851748bda493a467b193a9d636764e",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlTObjDrivers.so": "af63af54e49452a4378261b0b83fb1af998537155ba04f5cdb503b5bf032eca7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_XmlXCAFDrivers.so": "efcfe0ee3130a950e0a025c8364aa050a030e8dd7b47f46930ff3bdb7f4c9ddd",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/__init__.py": "5b00f4f2b017daaa5e5671bf5825e5643b3441deeb8180a301c941bf94b1e489",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_gce.so": "1b7d4a81e05df6f7d215f0318f588bb3d9de0c22223515d8081132cc046a9c5d",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_gp.so": "5cac7ba38baec29494cece3a8a575d35daf58572ad6125b5dc724854e21b497c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/_math.so": "cf7eb02de1708d7e4b16ec12fba0104e18ced40796bed5fd7cfbe79b432dfda7",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/gce.py": "f2775dbb3d05a62de5d8f3ff754c4b0d26ef01dc1543b956e4b1f840a7f0cad4",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/gp.py": "b0386e337bb2c5387ab4c5db8680bda71a6a1b3c1f3c4353a2806afa18743211",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Core/math.py": "843390269103b0bf0601408ef41adb76174165ccc24bc88ea9acfb18c468abbf",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/OCCViewer.py": "890ccb89a61d0614d17f1d2be1eaa6ed4df690c21d62361c28bc657cd5436889",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/SimpleGui.py": "7e67932dbeded97679a445606865ea81e7131a718f9e586a73e24eaf03d8de97",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/WebGl/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/WebGl/flask_server.py": "16a5aa2e2e0ee104df099129c8a59f4b11d987978fa92f01e42a99e1cba828d1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/WebGl/jupyter_renderer.py": "c17b6351844aab2ff6b89c839344b014eec8accfc105ca9bf18bd5e8ac157c79",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/WebGl/simple_server.py": "d29bc3835e9e8cac39396a422784e0fbfc426939f20c9096101c2773f323838c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/WebGl/threejs_renderer.py": "c5ee4a80a42d01d5263695ac8199b74b2c2332bb0d79744f9d89e87c547bc7f1",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/WebGl/x3dom_renderer.py": "a9282ea36b93e3cc658011b039e6d770388d24a65c751234b1359db049d44569",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/backend.py": "b4339543703960ddf75e87f194930931eb0f44836909c212d000c979a25a2815",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/qtDisplay.py": "197b7536364a3f2d77250ec205cc2f4ea3df126e984b7a13b64a290733794d5c",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/tkDisplay.py": "af97f901ea7880fb3794036ee6ff346ab3999179475a8601b36acfc29f4c3577",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Display/wxDisplay.py": "39c25374e50e508098c8544c656216ab5aab3e80dc3d9e79eff983284a6e0cbe",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Extend/DataExchange.py": "7cb1edbfb2e6ee32d952db9b17a2ae098ea91c11c8e8be580f29551dcca06961",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Extend/LayerManager.py": "c16d17fe47ff396b4909bba9c2d6c6f2350cd565a020461a7b5ea125844a1580",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Extend/ShapeFactory.py": "be53d947dedacb2d23b82f43ac2e7a9f3e62e5d3e818a5e3648d2018c2c3513b",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Extend/TopologyUtils.py": "ee90ca626f342e45299a16743db19a207845674d6110b8052cea2e3498e320d9",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Extend/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Wrapper/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/Wrapper/wrapper_utils.py": "a7fd37a46523824aa43e3bcca3110f699db418346a2f61210099f0583c787a97",
+                "bundle/Contents/Resources/lib/python3.1/site-packages/OCC/__init__.py": "5b00f4f2b017daaa5e5671bf5825e5643b3441deeb8180a301c941bf94b1e489",
+                "bundle/Contents/packages.txt": "baf539454d6db8ac4ef45cc0dd278682432d8b61f8eb074db13d62267b26fbf2",
+                "prefix/conda-meta/history": "e3c14ad1a711a776236298849a1beb5cf0088840bc317fa3839ebda792c92164"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "mechanical/pong-v6-devkit-2-drawing.pdf",
+      "bytes": 299783,
+      "sha256": "622274bcb37c8f7836c8ca2860196d39dabe8746740c7c2243a7886dc7c527f0",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "preview": false,
+        "recipe_key": "b5a549b462b88fd530fb6ebf9bad5680b555211e3f4ab813cba7eb0d1e1ab021",
+        "target": "all"
+      },
+      "derived_from": {
+        "path": "mechanical/pong-v6-devkit-2-assembly.step",
+        "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399"
+      }
+    },
+    {
+      "path": "mechanical/pong-v6-devkit-2-drawing.svg",
+      "bytes": 1906359,
+      "sha256": "90dbbd193b99e0ba7da743abef8a9382aca0cc3a9aca07da3678e0a3e09d042e",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "preview": false,
+        "recipe_key": "b5a549b462b88fd530fb6ebf9bad5680b555211e3f4ab813cba7eb0d1e1ab021",
+        "target": "all"
+      },
+      "derived_from": {
+        "path": "mechanical/pong-v6-devkit-2-assembly.step",
+        "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399"
+      }
+    },
+    {
+      "path": "mechanical/pong-v6-devkit-2-preview-back.webp",
+      "bytes": 2286350,
+      "sha256": "87f5df73b1daa67731912c52ba750a185222d8f87abdca29703389494fd50a18",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "image_encoding": {
+          "encoding": {
+            "implementation_sha256": "b61fbefebfcfc0f22b391606294c2288c240f4520972158a390079c2a7479fa6",
+            "libwebp": "1.6.0",
+            "metadata_policy": "srgb-or-source-icc;preserve-exif-xmp;rgba8-v1",
+            "pillow": "12.3.0",
+            "policy": {
+              "exact": true,
+              "format": "WEBP",
+              "lossless": true,
+              "method": 4,
+              "quality": 80
+            },
+            "schema_version": 1
+          },
+          "height": 2400,
+          "rgba_sha256": "996ef9b72f185b6d0ad3ff757a6933d9c73bf3089ef3826be6cd3777fda23419",
+          "source_sha256": "dbf87fcef0a05503fc0323b439bfe81f79c4a9438605b37b0b43d671befa21e1",
+          "width": 3200
+        },
+        "mechanical_preview": {
+          "height": 2400,
+          "renderer": {
+            "background": "white",
+            "component_depth_bias_mm": {
+              "base": 0.001,
+              "direction": "outward Z",
+              "maximum": 0.002,
+              "per_id": 1e-06,
+              "scope": "anonymous component boxes only"
+            },
+            "connector_colors": "public STEP face colors",
+            "device": "CPU",
+            "edge_deflection_mm": 0.01,
+            "engine": "CYCLES",
+            "led_profile_sha256": "6dc298a3f0a7da1a743d58914b19958000fddac4b6ba8bfc928b8e895b11e888",
+            "led_profiles": {
+              "carrier": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D3": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D4": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D5": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D6": {
+                  "color": "blue",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D7": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D8": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                }
+              },
+              "receiver": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D4": {
+                  "color": "yellow",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D5": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D6": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                }
+              }
+            },
+            "name": "Blender Cycles",
+            "projection": "orthographic",
+            "samples": 48,
+            "scene_sha256": "2cb4fb28317a3928e130faa8e79d770b036568a8f99b007d6b7cf8910ca2ecc2",
+            "shadows": "shadow catcher",
+            "tessellation_deflection_mm": 0.005,
+            "version": "5.2.2 LTS"
+          },
+          "step_sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399",
+          "view": "back",
+          "width": 3200
+        },
+        "preview": false,
+        "recipe_key": "3c9b33802b6bdc3a6d194afd0b2570150dbe7fd7614b1133b738da68ed00e0c1",
+        "target": "all"
+      },
+      "derived_from": {
+        "path": "mechanical/pong-v6-devkit-2-assembly.step",
+        "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399"
+      }
+    },
+    {
+      "path": "mechanical/pong-v6-devkit-2-preview-front.webp",
+      "bytes": 3218926,
+      "sha256": "2c3e88c715f4f1a7fae52f1846804a1563b2789c9b44823318d7b50c162cc331",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "image_encoding": {
+          "encoding": {
+            "implementation_sha256": "b61fbefebfcfc0f22b391606294c2288c240f4520972158a390079c2a7479fa6",
+            "libwebp": "1.6.0",
+            "metadata_policy": "srgb-or-source-icc;preserve-exif-xmp;rgba8-v1",
+            "pillow": "12.3.0",
+            "policy": {
+              "exact": true,
+              "format": "WEBP",
+              "lossless": true,
+              "method": 4,
+              "quality": 80
+            },
+            "schema_version": 1
+          },
+          "height": 2400,
+          "rgba_sha256": "27e353f011ca374821ac27c8a7fdee36efc2bec88b432aa874949d46716c15b8",
+          "source_sha256": "16e11342173c1d1fa17df33e5a93657650a609a89b6ee0bf3b7beaf467753ff4",
+          "width": 3200
+        },
+        "mechanical_preview": {
+          "height": 2400,
+          "renderer": {
+            "background": "white",
+            "component_depth_bias_mm": {
+              "base": 0.001,
+              "direction": "outward Z",
+              "maximum": 0.002,
+              "per_id": 1e-06,
+              "scope": "anonymous component boxes only"
+            },
+            "connector_colors": "public STEP face colors",
+            "device": "CPU",
+            "edge_deflection_mm": 0.01,
+            "engine": "CYCLES",
+            "led_profile_sha256": "6dc298a3f0a7da1a743d58914b19958000fddac4b6ba8bfc928b8e895b11e888",
+            "led_profiles": {
+              "carrier": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D3": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D4": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D5": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D6": {
+                  "color": "blue",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D7": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D8": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                }
+              },
+              "receiver": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D4": {
+                  "color": "yellow",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D5": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D6": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                }
+              }
+            },
+            "name": "Blender Cycles",
+            "projection": "orthographic",
+            "samples": 48,
+            "scene_sha256": "2cb4fb28317a3928e130faa8e79d770b036568a8f99b007d6b7cf8910ca2ecc2",
+            "shadows": "shadow catcher",
+            "tessellation_deflection_mm": 0.005,
+            "version": "5.2.2 LTS"
+          },
+          "step_sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399",
+          "view": "front",
+          "width": 3200
+        },
+        "preview": false,
+        "recipe_key": "3c9b33802b6bdc3a6d194afd0b2570150dbe7fd7614b1133b738da68ed00e0c1",
+        "target": "all"
+      },
+      "derived_from": {
+        "path": "mechanical/pong-v6-devkit-2-assembly.step",
+        "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399"
+      }
+    },
+    {
+      "path": "mechanical/pong-v6-devkit-2-preview-iso.webp",
+      "bytes": 2222352,
+      "sha256": "4c5603c11e67816315ac5eaf5df4e4f754da1b2d36d4baa37b2c1951caacfab0",
+      "source": {
+        "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+        "variant": "Module",
+        "placement": {
+          "mounting": "soldered",
+          "seating_gap_mm": 0.0,
+          "rotation_deg": -90.0,
+          "carrier_pin1_kicad_mm": [
+            274.131454,
+            73.584521
+          ],
+          "module_pin1_kicad_mm": [
+            83.65867,
+            40.98967
+          ],
+          "carrier_aux_origin_mm": [
+            0.0,
+            0.0
+          ],
+          "carrier_thickness_mm": 1.6062,
+          "module_thickness_mm": 0.854
+        },
+        "module_settings_sha256": "f6f0553d7ddb61dd4e161ba80a0c2d561df4eecf0157f6c7df2d33d392d6398b",
+        "carrier": {
+          "board_sha256": "8315edbd51f51409be74bd14d789ca49ddd3c12855d481135a568781beb57886",
+          "project_sha256": "6d9e54b38b8fa2ad23a0033dbd40c1bac0ed4d97ca7053ad15b38eaf415904c5",
+          "model_inputs_sha256": "f11d3f76b83c99e764a29891db94f6bc90ab03601122cfff7ecba962c6f0e5c7",
+          "overrides_sha256": "2bc8166d9674f191a181824c1e77dc0aeb265b0c75d93f9ae692056627af3190"
+        },
+        "module": {
+          "board_sha256": "ca720fcbe39bcd4e169b4497d361022da01f6e016d0780daadd93eff7ca3fc69",
+          "project_sha256": "f321a9ad5c892c4a7c20a23d02423159634e18236c4c9c5e53d6eff05ed72c5d",
+          "model_inputs_sha256": "8351080381227fd519c9d0e269be391f14e122ab22615be0aab1bc45e71d8f0d",
+          "overrides_sha256": "e225d6bda731e91358752ac8df7ce4ef9cee8dd7672422571a75ff6cfade28b4"
+        }
+      },
+      "generation": {
+        "image_encoding": {
+          "encoding": {
+            "implementation_sha256": "b61fbefebfcfc0f22b391606294c2288c240f4520972158a390079c2a7479fa6",
+            "libwebp": "1.6.0",
+            "metadata_policy": "srgb-or-source-icc;preserve-exif-xmp;rgba8-v1",
+            "pillow": "12.3.0",
+            "policy": {
+              "exact": true,
+              "format": "WEBP",
+              "lossless": true,
+              "method": 4,
+              "quality": 80
+            },
+            "schema_version": 1
+          },
+          "height": 2400,
+          "rgba_sha256": "c37cb0751488cfa909339706c4917be972772b77844afe9d6767b20047cfe8c4",
+          "source_sha256": "1b817c57937379dea564fa861469334a4267287c4eceffe7b936b46d99bea38b",
+          "width": 3200
+        },
+        "mechanical_preview": {
+          "height": 2400,
+          "renderer": {
+            "background": "white",
+            "component_depth_bias_mm": {
+              "base": 0.001,
+              "direction": "outward Z",
+              "maximum": 0.002,
+              "per_id": 1e-06,
+              "scope": "anonymous component boxes only"
+            },
+            "connector_colors": "public STEP face colors",
+            "device": "CPU",
+            "edge_deflection_mm": 0.01,
+            "engine": "CYCLES",
+            "led_profile_sha256": "6dc298a3f0a7da1a743d58914b19958000fddac4b6ba8bfc928b8e895b11e888",
+            "led_profiles": {
+              "carrier": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D3": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D4": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D5": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D6": {
+                  "color": "blue",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D7": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0603_1608Metric"
+                },
+                "D8": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0603_1608Metric"
+                }
+              },
+              "receiver": {
+                "D1": {
+                  "color": "green",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D2": {
+                  "color": "yellow",
+                  "on": true,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D4": {
+                  "color": "yellow",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D5": {
+                  "color": "red",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                },
+                "D6": {
+                  "color": "green",
+                  "on": false,
+                  "package": "LED_0201_0603Metric"
+                }
+              }
+            },
+            "lens_mm": 50.0,
+            "name": "Blender Cycles",
+            "projection": "perspective",
+            "samples": 48,
+            "scene_sha256": "2cb4fb28317a3928e130faa8e79d770b036568a8f99b007d6b7cf8910ca2ecc2",
+            "shadows": "shadow catcher",
+            "tessellation_deflection_mm": 0.005,
+            "version": "5.2.2 LTS"
+          },
+          "step_sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399",
+          "view": "iso",
+          "width": 3200
+        },
+        "preview": false,
+        "recipe_key": "3c9b33802b6bdc3a6d194afd0b2570150dbe7fd7614b1133b738da68ed00e0c1",
+        "target": "all"
+      },
+      "derived_from": {
+        "path": "mechanical/pong-v6-devkit-2-assembly.step",
+        "sha256": "30bb08fd13651eb01c4bbceebbbbec67cc90dd317d4160863292aaf5b6091399"
+      }
+    }
+  ]
+}
